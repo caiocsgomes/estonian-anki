@@ -1,10 +1,11 @@
 # Estonian Anki
 
-Twenty kitchen cards with pictures from EKI Sõnaveeb.
+An Estonian vocabulary deck managed as code.
+Add and refine cards across topics with AI agents.
 The target deck is `Languages::Eesti`.
 The front shows only a picture.
 The back shows three singular forms: nominative, genitive, and partitive.
-The forms appear on one line: `lusikas, lusika, lusikat`.
+The forms appear on one comma-separated line.
 The English meaning appears below the forms.
 Answers use a 24px font. English meanings use a 16px font.
 Source links remain in the repository and do not appear on cards.
@@ -25,11 +26,11 @@ Building requires neither an Ekilex API key nor a running Anki instance.
 
 ## Import the cards
 
-Open `dist/sequence/01-et-kitchen-001.apkg` with Anki Desktop.
+Open the first numbered package in `dist/sequence/` with Anki Desktop.
 Preview the card in Anki's browser.
 Import the next numbered package when ready.
 
-To import all twenty cards, open `dist/estonian-kitchen.apkg`.
+To import all cards, open the complete `.apkg` package directly inside `dist/`.
 Both methods use the same note identities.
 Keep the imported note type and allow existing notes to update.
 Do not select an import option that creates duplicates.
