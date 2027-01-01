@@ -1,0 +1,11 @@
+{
+  "word": "vispel",
+  "word_id": 257390,
+  "paradigm_id": 1555185,
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/257390",
+  "forms": {"nominative": "vispel", "partitive": "visplit", "genitive": "vispli"},
+  "meaning_id": 121180,
+  "definition": "vahule kloppimise riist",
+  "api_url": "https://ekilex.ee/api/word/details/257390",
+  "image_url": "https://sonaveeb.ee/files/images/vispel.svg"
+}

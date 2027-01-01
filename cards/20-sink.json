@@ -1,0 +1,13 @@
+{
+  "id": "et-kitchen-020",
+  "order": 20,
+  "forms": {
+    "nominative": "kraanikauss",
+    "partitive": "kraanikaussi",
+    "genitive": "kraanikausi"
+  },
+  "context": "sink",
+  "image": "et-kitchen-020.svg",
+  "tags": ["estonian::kitchen"],
+  "source": "186190.json"
+}

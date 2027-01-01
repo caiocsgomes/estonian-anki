@@ -1,0 +1,12 @@
+{
+  "word": "röster",
+  "word_id": 229724,
+  "paradigm_id": 1373845,
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/229724",
+  "forms": {"nominative": "röster", "partitive": "röstrit", "genitive": "röstri"},
+  "alternative_forms": {"nominative": "röster", "partitive": "rösterit", "genitive": "rösteri"},
+  "meaning_id": 92851,
+  "definition": "seade, mille abil pruunistatakse saia- või leivaviile",
+  "api_url": "https://ekilex.ee/api/word/details/229724",
+  "image_url": "https://sonaveeb.ee/files/images/r7ster.svg"
+}

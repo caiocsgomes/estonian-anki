@@ -1,0 +1,13 @@
+{
+  "id": "et-kitchen-001",
+  "order": 1,
+  "forms": {
+    "nominative": "lusikas",
+    "partitive": "lusikat",
+    "genitive": "lusika"
+  },
+  "context": "spoon",
+  "image": "et-kitchen-001.svg",
+  "tags": ["estonian::kitchen"],
+  "source": "197146.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "et-kitchen-016",
+  "order": 16,
+  "forms": {
+    "nominative": "veekeetja",
+    "partitive": "veekeetjat",
+    "genitive": "veekeetja"
+  },
+  "context": "electric kettle",
+  "image": "et-kitchen-016.svg",
+  "tags": ["estonian::kitchen"],
+  "source": "255125.json"
+}

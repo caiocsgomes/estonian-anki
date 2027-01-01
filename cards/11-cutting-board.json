@@ -1,0 +1,13 @@
+{
+  "id": "et-kitchen-011",
+  "order": 11,
+  "forms": {
+    "nominative": "lõikelaud",
+    "partitive": "lõikelauda",
+    "genitive": "lõikelaua"
+  },
+  "context": "cutting board",
+  "image": "et-kitchen-011.svg",
+  "tags": ["estonian::kitchen"],
+  "source": "197517.json"
+}

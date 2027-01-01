@@ -1,0 +1,13 @@
+{
+  "id": "et-kitchen-019",
+  "order": 19,
+  "forms": {
+    "nominative": "ahi",
+    "partitive": "ahju",
+    "genitive": "ahju"
+  },
+  "context": "oven",
+  "image": "et-kitchen-019.svg",
+  "tags": ["estonian::kitchen"],
+  "source": "155303.json"
+}

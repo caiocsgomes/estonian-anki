@@ -1,0 +1,13 @@
+{
+  "id": "et-kitchen-014",
+  "order": 14,
+  "forms": {
+    "nominative": "kulp",
+    "partitive": "kulpi",
+    "genitive": "kulbi"
+  },
+  "context": "ladle",
+  "image": "et-kitchen-014.svg",
+  "tags": ["estonian::kitchen"],
+  "source": "187499.json"
+}

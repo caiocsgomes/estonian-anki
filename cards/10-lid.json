@@ -1,0 +1,13 @@
+{
+  "id": "et-kitchen-010",
+  "order": 10,
+  "forms": {
+    "nominative": "kaas",
+    "partitive": "kaant",
+    "genitive": "kaane"
+  },
+  "context": "lid",
+  "image": "et-kitchen-010.svg",
+  "tags": ["estonian::kitchen"],
+  "source": "175885.json"
+}

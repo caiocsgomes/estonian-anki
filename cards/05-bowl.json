@@ -1,0 +1,13 @@
+{
+  "id": "et-kitchen-005",
+  "order": 5,
+  "forms": {
+    "nominative": "kauss",
+    "partitive": "kaussi",
+    "genitive": "kausi"
+  },
+  "context": "bowl",
+  "image": "et-kitchen-005.jpg",
+  "tags": ["estonian::kitchen"],
+  "source": "179411.json"
+}

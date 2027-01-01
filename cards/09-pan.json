@@ -1,0 +1,13 @@
+{
+  "id": "et-kitchen-009",
+  "order": 9,
+  "forms": {
+    "nominative": "pann",
+    "partitive": "panni",
+    "genitive": "panni"
+  },
+  "context": "frying pan",
+  "image": "et-kitchen-009.jpg",
+  "tags": ["estonian::kitchen"],
+  "source": "213577.json"
+}

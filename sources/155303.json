@@ -1,0 +1,11 @@
+{
+  "word": "ahi",
+  "word_id": 155303,
+  "paradigm_id": 1536214,
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/155303",
+  "forms": {"nominative": "ahi", "partitive": "ahju", "genitive": "ahju"},
+  "meaning_id": 10972,
+  "definition": "pliidi sisse ehitatud kinnine kamber toidu küpsetamiseks",
+  "api_url": "https://ekilex.ee/api/word/details/155303",
+  "image_url": "https://sonaveeb.ee/files/images/ahi.svg"
+}

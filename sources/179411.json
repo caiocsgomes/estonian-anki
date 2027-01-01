@@ -1,0 +1,11 @@
+{
+  "word": "kauss",
+  "word_id": 179411,
+  "paradigm_id": 1356525,
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/179411",
+  "forms": {"nominative": "kauss", "partitive": "kaussi", "genitive": "kausi"},
+  "meaning_id": 37576,
+  "definition": "savist, klaasist või muust materjalist ümmargune või ovaalne sügav nõu toitude säilitamiseks või serveerimiseks",
+  "api_url": "https://ekilex.ee/api/word/details/179411",
+  "image_url": "https://sonaveeb.ee/files/images/kauss.jpg"
+}

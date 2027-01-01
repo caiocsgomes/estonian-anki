@@ -1,0 +1,13 @@
+{
+  "id": "et-kitchen-007",
+  "order": 7,
+  "forms": {
+    "nominative": "klaas",
+    "partitive": "klaasi",
+    "genitive": "klaasi"
+  },
+  "context": "drinking glass",
+  "image": "et-kitchen-007.jpg",
+  "tags": ["estonian::kitchen"],
+  "source": "182194.json"
+}

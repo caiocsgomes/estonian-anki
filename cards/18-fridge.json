@@ -1,0 +1,13 @@
+{
+  "id": "et-kitchen-018",
+  "order": 18,
+  "forms": {
+    "nominative": "külmkapp",
+    "partitive": "külmkappi",
+    "genitive": "külmkapi"
+  },
+  "context": "refrigerator",
+  "image": "et-kitchen-018.svg",
+  "tags": ["estonian::kitchen"],
+  "source": "191192.json"
+}

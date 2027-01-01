@@ -1,0 +1,11 @@
+{
+  "word": "sõel",
+  "word_id": 238488,
+  "paradigm_id": 1560746,
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/238488",
+  "forms": {"nominative": "sõel", "partitive": "sõela", "genitive": "sõela"},
+  "meaning_id": 101852,
+  "definition": "võrgust või avadega seintest kauss teatud osade eraldamiseks ainest või aine ühtlaseks peenestamiseks",
+  "api_url": "https://ekilex.ee/api/word/details/238488",
+  "image_url": "https://sonaveeb.ee/files/images/s6el.svg"
+}

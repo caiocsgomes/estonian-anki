@@ -1,0 +1,13 @@
+{
+  "id": "et-kitchen-012",
+  "order": 12,
+  "forms": {
+    "nominative": "riiv",
+    "partitive": "riivi",
+    "genitive": "riivi"
+  },
+  "context": "grater",
+  "image": "et-kitchen-012.jpg",
+  "tags": ["estonian::kitchen"],
+  "source": "227747.json"
+}

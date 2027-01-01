@@ -1,0 +1,13 @@
+{
+  "id": "et-kitchen-002",
+  "order": 2,
+  "forms": {
+    "nominative": "kahvel",
+    "partitive": "kahvlit",
+    "genitive": "kahvli"
+  },
+  "context": "fork",
+  "image": "et-kitchen-002.svg",
+  "tags": ["estonian::kitchen"],
+  "source": "176664.json"
+}

@@ -1,0 +1,11 @@
+{
+  "word": "veekeetja",
+  "word_id": 255125,
+  "paradigm_id": 1555146,
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/255125",
+  "forms": {"nominative": "veekeetja", "partitive": "veekeetjat", "genitive": "veekeetja"},
+  "meaning_id": 118977,
+  "definition": "vee keetmiseks kasutatav seade, hrl elektriline kann",
+  "api_url": "https://ekilex.ee/api/word/details/255125",
+  "image_url": "https://sonaveeb.ee/files/images/veekeetja.svg"
+}

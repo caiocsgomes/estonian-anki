@@ -1,0 +1,11 @@
+{
+  "word": "kraanikauss",
+  "word_id": 186190,
+  "paradigm_id": 1331718,
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/186190",
+  "forms": {"nominative": "kraanikauss", "partitive": "kraanikaussi", "genitive": "kraanikausi"},
+  "meaning_id": 45377,
+  "definition": "veekraani alla paigaldatav kausilaadne anum, mis on ühenduses kanalisatsioonitorustikuga",
+  "api_url": "https://ekilex.ee/api/word/details/186190",
+  "image_url": "https://sonaveeb.ee/files/images/k77k_kraanikauss.svg"
+}

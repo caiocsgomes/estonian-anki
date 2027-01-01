@@ -1,0 +1,13 @@
+{
+  "id": "et-kitchen-017",
+  "order": 17,
+  "forms": {
+    "nominative": "röster",
+    "partitive": "röstrit",
+    "genitive": "röstri"
+  },
+  "context": "toaster",
+  "image": "et-kitchen-017.svg",
+  "tags": ["estonian::kitchen"],
+  "source": "229724.json"
+}

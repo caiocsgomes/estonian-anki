@@ -1,0 +1,13 @@
+{
+  "id": "et-kitchen-015",
+  "order": 15,
+  "forms": {
+    "nominative": "vispel",
+    "partitive": "visplit",
+    "genitive": "vispli"
+  },
+  "context": "whisk",
+  "image": "et-kitchen-015.svg",
+  "tags": ["estonian::kitchen"],
+  "source": "257390.json"
+}

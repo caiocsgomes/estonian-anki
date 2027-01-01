@@ -1,0 +1,13 @@
+{
+  "id": "et-kitchen-006",
+  "order": 6,
+  "forms": {
+    "nominative": "tass",
+    "partitive": "tassi",
+    "genitive": "tassi"
+  },
+  "context": "cup",
+  "image": "et-kitchen-006.jpg",
+  "tags": ["estonian::kitchen"],
+  "source": "242527.json"
+}

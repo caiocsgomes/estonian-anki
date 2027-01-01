@@ -1,0 +1,13 @@
+{
+  "id": "et-kitchen-008",
+  "order": 8,
+  "forms": {
+    "nominative": "pott",
+    "partitive": "potti",
+    "genitive": "poti"
+  },
+  "context": "cooking pot",
+  "image": "et-kitchen-008.jpg",
+  "tags": ["estonian::kitchen"],
+  "source": "219455.json"
+}

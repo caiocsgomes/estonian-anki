@@ -1,0 +1,11 @@
+{
+  "word": "kaas",
+  "word_id": 175885,
+  "paradigm_id": 1317839,
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/175885",
+  "forms": {"nominative": "kaas", "partitive": "kaant", "genitive": "kaane"},
+  "meaning_id": 33555,
+  "definition": "mingi eseme, hrl nõu, kasti vm mahuti ülemine, avaust sulgev osa",
+  "api_url": "https://ekilex.ee/api/word/details/175885",
+  "image_url": "https://sonaveeb.ee/files/images/kaas.svg"
+}

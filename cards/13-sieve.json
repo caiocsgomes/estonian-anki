@@ -1,0 +1,13 @@
+{
+  "id": "et-kitchen-013",
+  "order": 13,
+  "forms": {
+    "nominative": "sõel",
+    "partitive": "sõela",
+    "genitive": "sõela"
+  },
+  "context": "sieve",
+  "image": "et-kitchen-013.svg",
+  "tags": ["estonian::kitchen"],
+  "source": "238488.json"
+}

@@ -1,0 +1,11 @@
+{
+  "word": "tass",
+  "word_id": 242527,
+  "paradigm_id": 1560956,
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/242527",
+  "forms": {"nominative": "tass", "partitive": "tassi", "genitive": "tassi"},
+  "meaning_id": 106038,
+  "definition": "hrl kõrvaga varustatud (väiksem) jooginõu",
+  "api_url": "https://ekilex.ee/api/word/details/242527",
+  "image_url": "https://sonaveeb.ee/files/images/tass.jpg"
+}

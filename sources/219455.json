@@ -1,0 +1,11 @@
+{
+  "word": "pott",
+  "word_id": 219455,
+  "paradigm_id": 1488666,
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/219455",
+  "forms": {"nominative": "pott", "partitive": "potti", "genitive": "poti"},
+  "meaning_id": 81911,
+  "definition": "lameda põhjaga anum toidu keetmise või hautamise tarvis",
+  "api_url": "https://ekilex.ee/api/word/details/219455",
+  "image_url": "https://sonaveeb.ee/files/images/pott.jpg"
+}

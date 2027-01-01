@@ -1,0 +1,11 @@
+{
+  "word": "klaas",
+  "word_id": 182194,
+  "paradigm_id": 1437420,
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/182194",
+  "forms": {"nominative": "klaas", "partitive": "klaasi", "genitive": "klaasi"},
+  "meaning_id": 40768,
+  "definition": "hrl läbipaistev väike jooginõu (nt joogiklaas, napsiklaas)",
+  "api_url": "https://ekilex.ee/api/word/details/182194",
+  "image_url": "https://sonaveeb.ee/files/images/klaas.jpg"
+}

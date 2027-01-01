@@ -1,0 +1,124 @@
+# Estonian Anki
+
+Twenty kitchen cards with pictures from EKI Sõnaveeb.
+The target deck is `Languages::Eesti`.
+The front shows only a picture.
+The back shows three singular forms: nominative, genitive, and partitive.
+The forms appear on one line: `lusikas, lusika, lusikat`.
+The English meaning appears below the forms.
+Answers use a 24px font. English meanings use a 16px font.
+Source links remain in the repository and do not appear on cards.
+
+## Start here
+
+Use Python 3.11 or later.
+Run these commands from the repository root:
+
+```sh
+make setup
+make check
+make build
+```
+
+The repository includes the card data and pictures.
+Building requires neither an Ekilex API key nor a running Anki instance.
+
+## Import the cards
+
+Open `dist/sequence/01-et-kitchen-001.apkg` with Anki Desktop.
+Preview the card in Anki's browser.
+Import the next numbered package when ready.
+
+To import all twenty cards, open `dist/estonian-kitchen.apkg`.
+Both methods use the same note identities.
+Keep the imported note type and allow existing notes to update.
+Do not select an import option that creates duplicates.
+
+`dist/preview.html` provides a browser preview.
+Anki's deck settings control study order.
+The package numbers control which card you import next.
+
+## Build without Make
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python scripts/build.py
+.venv/bin/python -m unittest discover -s tests -v
+```
+
+To restore missing pictures, run `.venv/bin/python scripts/fetch_media.py`.
+
+## Update Anki directly
+
+Install [AnkiConnect](https://ankiweb.net/shared/info/2055492159) in Anki Desktop.
+Its add-on code is `2055492159`.
+Restart Anki and keep it open.
+
+Preview the changes:
+
+```sh
+.venv/bin/python scripts/sync.py
+```
+
+Apply the changes:
+
+```sh
+.venv/bin/python scripts/sync.py --apply
+```
+
+The script connects to `http://127.0.0.1:8765`.
+Set `ANKICONNECT_KEY` if your AnkiConnect configuration requires a key.
+AnkiConnect operates through Anki Desktop, not directly through AnkiWeb or the mobile apps.
+Use Anki's normal synchronization to send changes to other devices.
+
+The script updates existing notes in place.
+New notes use package imports with stable GUIDs.
+This keeps manual imports and direct updates compatible.
+The script adds tags without removing your tags.
+It does not delete notes or change review scheduling.
+
+The script records synchronized content in `.state/anki.json`.
+It stops when Anki content differs from both that record and the repository.
+Resolve such conflicts by editing the JSON note before retrying.
+Keep `.state/` on the computer that runs synchronization.
+Manual package imports use Anki's own update rules instead of this conflict check.
+
+## Files
+
+| Path | Purpose |
+|---|---|
+| `AGENTS.md` | Rules for AI agents |
+| `cards/` | Editable JSON notes with stable IDs |
+| `templates/` | Front, back, and styling |
+| `sources/` | Dictionary references and meaning evidence |
+| `media/` | Pictures embedded in the packages |
+| `scripts/` | Validation, download, build, and synchronization |
+| `tests/` | Package and update checks |
+| `dist/` | Generated import packages and preview |
+| `Makefile` | Setup, checks, builds, and synchronization commands |
+
+Git tracks the card data, source evidence, pictures, templates, scripts, and tests.
+Git ignores `.venv/`, `dist/`, `.state/`, and `.env` files.
+Rebuild `dist/` after cloning the repository.
+
+Keep note IDs, model IDs, field order, and template order unchanged.
+Changing an answer does not require a new ID.
+Use a new ID for a different learning target.
+The synchronization script updates note content, templates, and styling.
+It preserves the existing template name and position.
+The legacy Question and Source fields stay empty to preserve the note schema.
+
+## Sources
+
+The initial vocabulary, meanings, and singular forms were checked through the Ekilex API.
+Source files record the selected word and meaning IDs.
+They also record the selected paradigm ID and all three singular forms.
+English meanings are editorial translations of those meanings.
+The images come from EKI Sõnaveeb URLs returned by Ekilex.
+Source links remain in `sources/`.
+Image rights remain with their respective owners; this repository does not assign an image license.
+
+Ekilex requests use the `ekilex-api-key` header.
+No API key is needed to build these checked-in notes.
+Keep any future API key in `EKILEX_API_KEY`, outside Git.

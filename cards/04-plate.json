@@ -1,0 +1,13 @@
+{
+  "id": "et-kitchen-004",
+  "order": 4,
+  "forms": {
+    "nominative": "taldrik",
+    "partitive": "taldrikut",
+    "genitive": "taldriku"
+  },
+  "context": "plate",
+  "image": "et-kitchen-004.jpg",
+  "tags": ["estonian::kitchen"],
+  "source": "241662.json"
+}

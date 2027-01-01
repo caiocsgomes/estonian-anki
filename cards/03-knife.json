@@ -1,0 +1,13 @@
+{
+  "id": "et-kitchen-003",
+  "order": 3,
+  "forms": {
+    "nominative": "nuga",
+    "partitive": "nuga",
+    "genitive": "noa"
+  },
+  "context": "knife",
+  "image": "et-kitchen-003.svg",
+  "tags": ["estonian::kitchen"],
+  "source": "209103.json"
+}

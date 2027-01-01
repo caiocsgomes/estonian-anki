@@ -1,0 +1,11 @@
+{
+  "word": "külmkapp",
+  "word_id": 191192,
+  "paradigm_id": 1465044,
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/191192",
+  "forms": {"nominative": "külmkapp", "partitive": "külmkappi", "genitive": "külmkapi"},
+  "meaning_id": 51057,
+  "definition": "külmutusseadmega kapp (toidu)ainete jahutatult või külmutatult säilitamiseks",
+  "api_url": "https://ekilex.ee/api/word/details/191192",
+  "image_url": "https://sonaveeb.ee/files/images/kylmkapp.svg"
+}
