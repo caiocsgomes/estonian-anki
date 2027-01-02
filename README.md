@@ -124,6 +124,7 @@ The legacy Question and Source fields stay empty to preserve the note schema.
 Ask the agent to read `AGENTS.md`, then specify the topic and number of cards.
 The guide covers lookup, evidence, identities, validation, previews, and synchronization.
 The agent needs `EKILEX_API_KEY` to verify new vocabulary.
+On this computer, load it from `~/.config/.credentials.sh` as described in `docs/ekilex.md`.
 
 ```sh
 .venv/bin/python scripts/notes.py list

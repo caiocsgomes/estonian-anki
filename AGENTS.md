@@ -39,7 +39,9 @@
 - Record the word ID, meaning ID, and image URL in `sources/`.
 - Keep form evidence and source links in `sources/`, outside the displayed card.
 - Use one verified paradigm consistently when a word has alternative forms.
-- Keep API keys in environment variables. Never save keys in files.
+- Keep API keys in environment variables. Never save keys in repository files.
+- Load `~/.config/.credentials.sh` in the same shell as the API command.
+- Do not print the credential file or its values. See `docs/ekilex.md` for the loading command.
 - Use `estonian::<topic>` tags, such as `estonian::food`.
 - Existing kitchen notes retain their IDs and tags.
 
@@ -48,7 +50,7 @@
 1. Search the inventory with `.venv/bin/python scripts/notes.py find "<word or English meaning>"`.
 2. Read `docs/ekilex.md` for the API commands and response fields.
 3. Check `EKILEX_API_KEY` without printing its value.
-4. If the key is missing, ask the user to provide it through the agent's environment.
+4. If the key is missing, load the credential file. Ask the user only if the key remains unavailable.
 5. Search Ekilex and select an Estonian word ID.
 6. Read the word details and select the intended meaning ID.
 7. Prefer the `eki` dataset when it provides the required evidence.

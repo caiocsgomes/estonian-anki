@@ -7,10 +7,24 @@ Its documentation is at <https://ekilex.ee/swagger-ui/index.html>.
 ## Credentials
 
 The helper reads `EKILEX_API_KEY` from its environment.
-The user must supply the key to the process running the agent.
+The local credential file is `~/.config/.credentials.sh`.
+Load it and run the API command in the same shell:
+
+```sh
+set +x
+set -a
+source "$HOME/.config/.credentials.sh"
+set +a
+.venv/bin/python scripts/ekilex.py search "lusikas"
+```
+
+`set -a` exports assignments from the credential file.
+Separate tool calls might not share environment variables.
+Do not display the credential file or its values.
+On another computer, the user must provide the key through that computer's environment.
 The helper sends it in the `ekilex-api-key` header.
 It does not read `.env` files.
-Do not paste a key into commands, source files, commits, or chat output.
+Do not paste a key into commands, repository files, commits, or chat output.
 Never forward this key to image hosts.
 
 The existing deck builds without a key.
