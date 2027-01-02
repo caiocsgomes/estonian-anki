@@ -8,7 +8,7 @@
     "present_sg1": "seisan"
   },
   "prompt": "Ma ___ järjekorras. (seisma)",
-  "answer": "seisan — Ma seisan järjekorras.",
+  "answer": "seisan",
   "meaning": "to stand",
   "tags": [],
   "source": "232145-95320-1386000.json"

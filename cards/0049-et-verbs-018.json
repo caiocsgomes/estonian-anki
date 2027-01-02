@@ -8,7 +8,7 @@
     "present_sg1": "mõtlen"
   },
   "prompt": "Ma ___ selle peale. (mõtlema)",
-  "answer": "mõtlen — Ma mõtlen selle peale.",
+  "answer": "mõtlen",
   "meaning": "to think",
   "tags": [],
   "source": "205352-11550-1379947.json"

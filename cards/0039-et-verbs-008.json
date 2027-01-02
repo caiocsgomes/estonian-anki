@@ -8,7 +8,7 @@
     "present_sg1": "vaatan"
   },
   "prompt": "Ma ___ õhtul filmi. (vaatama)",
-  "answer": "vaatan — Ma vaatan õhtul filmi.",
+  "answer": "vaatan",
   "meaning": "to watch, to look at",
   "tags": [],
   "source": "252132-96440-1389396.json"

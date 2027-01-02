@@ -103,8 +103,8 @@ def load_notes(root=ROOT):
                     raise ValueError(f"{path}: invalid {form_name} form")
             if "___" not in note["prompt"] or f'({note["forms"]["ma"]})' not in note["prompt"]:
                 raise ValueError(f"{path}: verb prompt must include ___ and ({note['forms']['ma']})")
-            if not note["answer"].startswith(f'{note["forms"]["present_sg1"]} — '):
-                raise ValueError(f"{path}: verb answer must start with '{note['forms']['present_sg1']} — '")
+            if note["answer"] != note["forms"]["present_sg1"]:
+                raise ValueError(f"{path}: verb answer must be exactly '{note['forms']['present_sg1']}'")
             if "image" in note:
                 _validate_image(note["image"], path, root)
         else:

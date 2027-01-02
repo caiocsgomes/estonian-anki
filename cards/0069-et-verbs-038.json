@@ -8,7 +8,7 @@
     "present_sg1": "küsin"
   },
   "prompt": "Ma ___ õpetajalt nõu. (küsima)",
-  "answer": "küsin — Ma küsin õpetajalt nõu.",
+  "answer": "küsin",
   "meaning": "to ask",
   "tags": [],
   "source": "191372-51270-1377654.json"

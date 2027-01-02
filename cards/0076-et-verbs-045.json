@@ -8,7 +8,7 @@
     "present_sg1": "kuulan"
   },
   "prompt": "Ma ___ hommikul raadiot. (kuulama)",
-  "answer": "kuulan — Ma kuulan hommikul raadiot.",
+  "answer": "kuulan",
   "meaning": "to listen",
   "tags": [],
   "source": "188463-48007-1383911.json"

@@ -237,7 +237,9 @@ class DeckTests(unittest.TestCase):
             path.write_text(json.dumps(bad_prompt))
             with self.assertRaisesRegex(ValueError, "verb prompt"):
                 load_notes(root)
-            bad_answer = dict(verb, answer="wrong — Ma lähen täna koju.")
+            answer = verb["forms"]["present_sg1"]
+            sentence = verb["prompt"].split(" (", 1)[0].replace("___", answer)
+            bad_answer = dict(verb, answer=f"{answer} — {sentence}")
             path.write_text(json.dumps(bad_answer))
             with self.assertRaisesRegex(ValueError, "verb answer"):
                 load_notes(root)
@@ -266,6 +268,10 @@ class DeckTests(unittest.TestCase):
         self.assertEqual(actions.count("updateModelTemplates"), 1)
         self.assertEqual(actions.count("updateModelStyling"), 1)
         self.assertEqual(set(templates), {"Sentence → Estonian Verb"})
+        back = templates["Sentence → Estonian Verb"]["Back"]
+        self.assertIn("{{FrontSide}}", back)
+        self.assertIn("{{Answer}}", back)
+        self.assertIn("{{Context}}", back)
 
     def test_no_card_targets_parent_deck_directly(self):
         for note in self.notes:

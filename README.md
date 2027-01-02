@@ -4,10 +4,13 @@ An Estonian vocabulary deck managed as code.
 Add and refine cards across topics with AI agents.
 Start new agent sessions with `AGENTS.md`.
 The parent deck is `Languages::Eesti`, with subdecks `Languages::Eesti::Nouns` and `Languages::Eesti::Verbs`.
-The front shows only a picture.
-The back shows three singular forms: nominative, genitive, and partitive.
+For nouns and adjectives, the front shows only a picture.
+Their backs show three singular forms: nominative, genitive, and partitive.
 The forms appear on one comma-separated line.
 The English meaning appears below the forms.
+For verbs, the front shows a sentence with a blank and an infinitive hint.
+When you reveal the answer, the prompt stays visible.
+The answer shows the missing verb form, with the English meaning and principal parts in Context.
 Answers use a 24px font. English meanings use a 16px font.
 Source links remain in the repository and do not appear on cards.
 

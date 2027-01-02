@@ -34,13 +34,13 @@
 
 - Follow the [*Fluent Forever* approach to verb conjugation](https://blog.fluent-forever.com/how-to-learn-verb-conjugations): learn verb forms in sentences.
 - Use one short Estonian sentence with one blank (`___`) and the `-ma` infinitive hint on the front.
-- Show the missing verb form and the complete sentence on the back (`<form> — <sentence>`).
+- Keep the front visible when you reveal the answer. Show only the missing verb form as the answer.
 - Show the English meaning and principal parts (`-ma`, `-da`, `ma`-present) in Context on the back.
 - Keep `image` optional for verb notes.
 - Store verb cards in the `Languages::Eesti::Verbs` deck without topic tags (`"tags": []`).
 - Use `et-verbs-<sequence>` as the stable ID.
 - Example front: `Ma ___ täna koju. (minema)`
-- Example back: `lähen — Ma lähen täna koju.`
+- Example answer: `lähen`
 - Example context: `to go · minema, minna, lähen`
 
 Verb note JSON schema:
@@ -56,7 +56,7 @@ Verb note JSON schema:
     "present_sg1": "<IndPrSg1 value>"
   },
   "prompt": "Ma ___ täna koju. (minema)",
-  "answer": "lähen — Ma lähen täna koju.",
+  "answer": "lähen",
   "meaning": "to go",
   "tags": [],
   "source": "<word_id>-<meaning_id>-<paradigm_id>.json"

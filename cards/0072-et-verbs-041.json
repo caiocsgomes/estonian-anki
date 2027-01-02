@@ -8,7 +8,7 @@
     "present_sg1": "kohtun"
   },
   "prompt": "Ma ___ täna sõbraga. (kohtuma)",
-  "answer": "kohtun — Ma kohtun täna sõbraga.",
+  "answer": "kohtun",
   "meaning": "to meet",
   "tags": [],
   "source": "183338-42047-1387691.json"

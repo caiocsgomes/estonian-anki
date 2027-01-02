@@ -8,7 +8,7 @@
     "present_sg1": "usun"
   },
   "prompt": "Ma ___ sinu sõnu. (uskuma)",
-  "answer": "usun — Ma usun sinu sõnu.",
+  "answer": "usun",
   "meaning": "to believe",
   "tags": [],
   "source": "251639-115368-1590493.json"

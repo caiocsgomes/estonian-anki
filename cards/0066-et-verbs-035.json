@@ -8,7 +8,7 @@
     "present_sg1": "mängin"
   },
   "prompt": "Ma ___ sõbraga malet. (mängima)",
-  "answer": "mängin — Ma mängin sõbraga malet.",
+  "answer": "mängin",
   "meaning": "to play",
   "tags": [],
   "source": "205835-67080-1388219.json"
