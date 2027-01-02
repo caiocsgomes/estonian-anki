@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-012",
+  "order": 43,
+  "forms": {
+    "ma": "magama",
+    "da": "magada",
+    "present_sg1": "magan"
+  },
+  "prompt": "Ma ___ öösel hästi. (magama)",
+  "answer": "magan — Ma magan öösel hästi.",
+  "meaning": "to sleep",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "199379-60236-1385493.json"
+}

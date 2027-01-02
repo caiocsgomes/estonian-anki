@@ -11,6 +11,8 @@ from common import ROOT
 def main():
     for path in sorted((ROOT / "cards").glob("*.json")):
         note = json.loads(path.read_text())
+        if not note.get("image"):
+            continue
         if Path(note["image"]).name != note["image"]:
             raise ValueError(f"Image must be a filename: {path}")
         target = ROOT / "media" / note["image"]

@@ -1,0 +1,18 @@
+{
+  "word": "õppima",
+  "word_id": 261332,
+  "meaning_id": 125240,
+  "paradigm_id": 1374781,
+  "forms": {
+    "ma": "õppima",
+    "da": "õppida",
+    "present_sg1": "õpin"
+  },
+  "definition": "harjutades ja korrates teadmisi, oskusi, vilumusi omandama (koolis, kellegi juhendamisel, iseseisvalt)",
+  "api_url": "https://ekilex.ee/api/word/details/261332",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/261332",
+  "frequency_rank": 1924,
+  "corpus_count": 2886,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

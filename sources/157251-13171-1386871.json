@@ -1,0 +1,18 @@
+{
+  "word": "andma",
+  "word_id": 157251,
+  "meaning_id": 13171,
+  "paradigm_id": 1386871,
+  "forms": {
+    "ma": "andma",
+    "da": "anda",
+    "present_sg1": "annan"
+  },
+  "definition": "midagi kellelegi ulatama, kellegi kätte toimetama",
+  "api_url": "https://ekilex.ee/api/word/details/157251",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/157251",
+  "frequency_rank": 1064,
+  "corpus_count": 5861,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

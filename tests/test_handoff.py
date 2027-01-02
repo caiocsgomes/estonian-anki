@@ -47,7 +47,8 @@ class HandoffTests(unittest.TestCase):
                 build.package(notes, root / "deck.apkg", model())
             with zipfile.ZipFile(root / "deck.apkg") as archive:
                 # The fixture shares a picture with an existing note.
-                self.assertEqual(len(json.loads(archive.read("media"))), len({n["image"] for n in notes}))
+                expected_media = {n["image"] for n in notes if n.get("image")}
+                self.assertEqual(len(json.loads(archive.read("media"))), len(expected_media))
                 database = root / "deck.db"
                 database.write_bytes(archive.read("collection.anki2"))
             with contextlib.closing(sqlite3.connect(database)) as connection:

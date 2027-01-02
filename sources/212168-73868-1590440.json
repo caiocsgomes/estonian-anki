@@ -1,0 +1,18 @@
+{
+  "word": "otsima",
+  "word_id": 212168,
+  "meaning_id": 73868,
+  "paradigm_id": 1590440,
+  "forms": {
+    "ma": "otsima",
+    "da": "otsida",
+    "present_sg1": "otsin"
+  },
+  "definition": "leida, kätte saada, avastada püüdma (nt ringi vaadates, uurides, nuputades)",
+  "api_url": "https://ekilex.ee/api/word/details/212168",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/212168",
+  "frequency_rank": 934,
+  "corpus_count": 6807,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

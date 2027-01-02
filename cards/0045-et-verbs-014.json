@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-014",
+  "order": 45,
+  "forms": {
+    "ma": "nägema",
+    "da": "näha",
+    "present_sg1": "näen"
+  },
+  "prompt": "Ma ___ aknast merd. (nägema)",
+  "answer": "näen — Ma näen aknast merd.",
+  "meaning": "to see",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "209827-71404-1385544.json"
+}

@@ -1,0 +1,18 @@
+{
+  "word": "surema",
+  "word_id": 237543,
+  "meaning_id": 179594,
+  "paradigm_id": 1389270,
+  "forms": {
+    "ma": "surema",
+    "da": "surra",
+    "present_sg1": "suren"
+  },
+  "definition": "elus olemast lakkama",
+  "api_url": "https://ekilex.ee/api/word/details/237543",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/237543",
+  "frequency_rank": 1561,
+  "corpus_count": 3731,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

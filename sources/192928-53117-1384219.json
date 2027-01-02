@@ -1,0 +1,18 @@
+{
+  "word": "laskma",
+  "word_id": 192928,
+  "meaning_id": 53117,
+  "paradigm_id": 1384219,
+  "forms": {
+    "ma": "laskma",
+    "da": "lasta",
+    "present_sg1": "lasen"
+  },
+  "definition": "midagi teha või juhtuda võimaldama, mitte keelama või takistama",
+  "api_url": "https://ekilex.ee/api/word/details/192928",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/192928",
+  "frequency_rank": 1260,
+  "corpus_count": 4820,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "B1"
+}

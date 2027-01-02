@@ -1,0 +1,18 @@
+{
+  "word": "küsima",
+  "word_id": 191372,
+  "meaning_id": 51270,
+  "paradigm_id": 1377654,
+  "forms": {
+    "ma": "küsima",
+    "da": "küsida",
+    "present_sg1": "küsin"
+  },
+  "definition": "küsimus(t)e abil midagi teada tahtma",
+  "api_url": "https://ekilex.ee/api/word/details/191372",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/191372",
+  "frequency_rank": 1671,
+  "corpus_count": 3424,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

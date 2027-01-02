@@ -1,0 +1,18 @@
+{
+  "word": "nägema",
+  "word_id": 209827,
+  "meaning_id": 71404,
+  "paradigm_id": 1385544,
+  "forms": {
+    "ma": "nägema",
+    "da": "näha",
+    "present_sg1": "näen"
+  },
+  "definition": "silmade abil esemeid ja keskkonda tajuma",
+  "api_url": "https://ekilex.ee/api/word/details/209827",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/209827",
+  "frequency_rank": 923,
+  "corpus_count": 6902,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

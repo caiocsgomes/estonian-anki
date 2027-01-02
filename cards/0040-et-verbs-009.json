@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-009",
+  "order": 40,
+  "forms": {
+    "ma": "võtma",
+    "da": "võtta",
+    "present_sg1": "võtan"
+  },
+  "prompt": "Ma ___ vihmavarju kaasa. (võtma)",
+  "answer": "võtan — Ma võtan vihmavarju kaasa.",
+  "meaning": "to take",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "258719-122512-1387481.json"
+}

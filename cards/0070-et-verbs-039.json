@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-039",
+  "order": 70,
+  "forms": {
+    "ma": "tooma",
+    "da": "tuua",
+    "present_sg1": "toon"
+  },
+  "prompt": "Ma ___ poest leiba. (tooma)",
+  "answer": "toon — Ma toon poest leiba.",
+  "meaning": "to bring",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "245647-109187-1590488.json"
+}

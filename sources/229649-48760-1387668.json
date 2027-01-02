@@ -1,0 +1,18 @@
+{
+  "word": "rääkima",
+  "word_id": 229649,
+  "meaning_id": 48760,
+  "paradigm_id": 1387668,
+  "forms": {
+    "ma": "rääkima",
+    "da": "rääkida",
+    "present_sg1": "räägin"
+  },
+  "definition": "suuliselt sõnu, lauseid moodustama, sel teel ennast väljendama",
+  "api_url": "https://ekilex.ee/api/word/details/229649",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/229649",
+  "frequency_rank": 398,
+  "corpus_count": 18896,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

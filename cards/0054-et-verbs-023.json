@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-023",
+  "order": 54,
+  "forms": {
+    "ma": "tapma",
+    "da": "tappa",
+    "present_sg1": "tapan"
+  },
+  "prompt": "Ma ___ toas sääse. (tapma)",
+  "answer": "tapan — Ma tapan toas sääse.",
+  "meaning": "to kill",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "242208-125711-1378031.json"
+}

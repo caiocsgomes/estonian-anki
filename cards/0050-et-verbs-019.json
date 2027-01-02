@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-019",
+  "order": 50,
+  "forms": {
+    "ma": "käima",
+    "da": "käia",
+    "present_sg1": "käin"
+  },
+  "prompt": "Ma ___ iga päev tööl. (käima)",
+  "answer": "käin — Ma käin iga päev tööl.",
+  "meaning": "to walk, to go regularly",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "189972-14864-1384607.json"
+}

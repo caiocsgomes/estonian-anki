@@ -1,0 +1,18 @@
+{
+  "word": "uskuma",
+  "word_id": 251639,
+  "meaning_id": 115368,
+  "paradigm_id": 1590493,
+  "forms": {
+    "ma": "uskuma",
+    "da": "uskuda",
+    "present_sg1": "usun"
+  },
+  "definition": "kellegi või millegi olemasolu ja mõjujõudu kindlaks pidama (ilma et seda tõestatud oleks)",
+  "api_url": "https://ekilex.ee/api/word/details/251639",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/251639",
+  "frequency_rank": 1430,
+  "corpus_count": 4139,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

@@ -1,0 +1,18 @@
+{
+  "word": "leidma",
+  "word_id": 193833,
+  "meaning_id": 54111,
+  "paradigm_id": 1387538,
+  "forms": {
+    "ma": "leidma",
+    "da": "leida",
+    "present_sg1": "leian"
+  },
+  "definition": "otsides või juhuslikult märkama või kätte saama",
+  "api_url": "https://ekilex.ee/api/word/details/193833",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/193833",
+  "frequency_rank": 889,
+  "corpus_count": 7215,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

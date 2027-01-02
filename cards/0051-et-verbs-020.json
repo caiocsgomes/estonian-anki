@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-020",
+  "order": 51,
+  "forms": {
+    "ma": "elama",
+    "da": "elada",
+    "present_sg1": "elan"
+  },
+  "prompt": "Ma ___ Tallinnas. (elama)",
+  "answer": "elan — Ma elan Tallinnas.",
+  "meaning": "to live",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "163251-19907-1567837.json"
+}

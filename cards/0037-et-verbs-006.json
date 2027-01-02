@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-006",
+  "order": 37,
+  "forms": {
+    "ma": "saama",
+    "da": "saada",
+    "present_sg1": "saan"
+  },
+  "prompt": "Ma ___ täna uue raamatu. (saama)",
+  "answer": "saan — Ma saan täna uue raamatu.",
+  "meaning": "to get, to receive",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "230083-93220-1590283.json"
+}

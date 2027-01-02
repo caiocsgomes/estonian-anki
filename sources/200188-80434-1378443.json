@@ -1,0 +1,18 @@
+{
+  "word": "maksma",
+  "word_id": 200188,
+  "meaning_id": 80434,
+  "paradigm_id": 1378443,
+  "forms": {
+    "ma": "maksma",
+    "da": "maksta",
+    "present_sg1": "maksan"
+  },
+  "definition": "tehtud töö, teenuse, saadud kauba vms eest raha andma",
+  "api_url": "https://ekilex.ee/api/word/details/200188",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/200188",
+  "frequency_rank": 1250,
+  "corpus_count": 4847,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

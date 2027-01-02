@@ -1,0 +1,18 @@
+{
+  "word": "teadma",
+  "word_id": 242713,
+  "meaning_id": 106202,
+  "paradigm_id": 1385776,
+  "forms": {
+    "ma": "teadma",
+    "da": "teada",
+    "present_sg1": "tean"
+  },
+  "definition": "millegi kohta infot, teadmist või teadmisi omama, millestki teadlik olema, milleski selgusel, kindel olema",
+  "api_url": "https://ekilex.ee/api/word/details/242713",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/242713",
+  "frequency_rank": 688,
+  "corpus_count": 9846,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

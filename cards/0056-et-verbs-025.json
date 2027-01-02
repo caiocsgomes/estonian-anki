@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-025",
+  "order": 56,
+  "forms": {
+    "ma": "jääma",
+    "da": "jääda",
+    "present_sg1": "jään"
+  },
+  "prompt": "Ma ___ täna koju. (jääma)",
+  "answer": "jään — Ma jään täna koju.",
+  "meaning": "to stay, to remain",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "175511-33131-1590544.json"
+}

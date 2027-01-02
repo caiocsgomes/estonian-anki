@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-049",
+  "order": 80,
+  "forms": {
+    "ma": "tunnistama",
+    "da": "tunnistada",
+    "present_sg1": "tunnistan"
+  },
+  "prompt": "Ma ___ oma viga. (tunnistama)",
+  "answer": "tunnistan — Ma tunnistan oma viga.",
+  "meaning": "to admit, to confess",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "248243-111865-1387759.json"
+}

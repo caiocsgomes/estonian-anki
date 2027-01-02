@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-030",
+  "order": 61,
+  "forms": {
+    "ma": "aitama",
+    "da": "aidata",
+    "present_sg1": "aitan"
+  },
+  "prompt": "Ma ___ ema köögis. (aitama)",
+  "answer": "aitan — Ma aitan ema köögis.",
+  "meaning": "to help",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "155602-10359-1563171.json"
+}

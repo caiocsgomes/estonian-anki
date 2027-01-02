@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-018",
+  "order": 49,
+  "forms": {
+    "ma": "mõtlema",
+    "da": "mõelda",
+    "present_sg1": "mõtlen"
+  },
+  "prompt": "Ma ___ selle peale. (mõtlema)",
+  "answer": "mõtlen — Ma mõtlen selle peale.",
+  "meaning": "to think",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "205352-11550-1379947.json"
+}

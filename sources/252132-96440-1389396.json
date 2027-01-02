@@ -1,0 +1,18 @@
+{
+  "word": "vaatama",
+  "word_id": 252132,
+  "meaning_id": 96440,
+  "paradigm_id": 1389396,
+  "forms": {
+    "ma": "vaatama",
+    "da": "vaadata",
+    "present_sg1": "vaatan"
+  },
+  "definition": "oma silmi, pilku millelegi või kellelegi suunama",
+  "api_url": "https://ekilex.ee/api/word/details/252132",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/252132",
+  "frequency_rank": 673,
+  "corpus_count": 10162,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

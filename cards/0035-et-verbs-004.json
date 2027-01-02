@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-004",
+  "order": 35,
+  "forms": {
+    "ma": "hakkama",
+    "da": "hakata",
+    "present_sg1": "hakkan"
+  },
+  "prompt": "Ma ___ nüüd tööle. (hakkama)",
+  "answer": "hakkan — Ma hakkan nüüd tööle.",
+  "meaning": "to start, to begin",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "167794-24758-1388637.json"
+}

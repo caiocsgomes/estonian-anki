@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-021",
+  "order": 52,
+  "forms": {
+    "ma": "sööma",
+    "da": "süüa",
+    "present_sg1": "söön"
+  },
+  "prompt": "Ma ___ hommikul putru. (sööma)",
+  "answer": "söön — Ma söön hommikul putru.",
+  "meaning": "to eat",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "239553-256808-1590562.json"
+}

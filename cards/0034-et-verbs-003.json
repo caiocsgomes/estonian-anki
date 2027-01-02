@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-003",
+  "order": 34,
+  "forms": {
+    "ma": "tegema",
+    "da": "teha",
+    "present_sg1": "teen"
+  },
+  "prompt": "Ma ___ hommikul kohvi. (tegema)",
+  "answer": "teen — Ma teen hommikul kohvi.",
+  "meaning": "to do, to make",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "243200-106698-1590282.json"
+}

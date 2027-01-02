@@ -1,0 +1,18 @@
+{
+  "word": "jääma",
+  "word_id": 175511,
+  "meaning_id": 33131,
+  "paradigm_id": 1590544,
+  "forms": {
+    "ma": "jääma",
+    "da": "jääda",
+    "present_sg1": "jään"
+  },
+  "definition": "mingis paigas, seisundis või olukorras püsima, sealt mitte lahkuma",
+  "api_url": "https://ekilex.ee/api/word/details/175511",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/175511",
+  "frequency_rank": 1246,
+  "corpus_count": 4875,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A2"
+}

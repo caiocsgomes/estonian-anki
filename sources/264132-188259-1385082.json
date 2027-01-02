@@ -1,0 +1,18 @@
+{
+  "word": "ütlema",
+  "word_id": 264132,
+  "meaning_id": 188259,
+  "paradigm_id": 1385082,
+  "forms": {
+    "ma": "ütlema",
+    "da": "öelda",
+    "present_sg1": "ütlen"
+  },
+  "definition": "infot, arvamust, suhtumist, tundeid vms sõnades suuliselt väljendama",
+  "api_url": "https://ekilex.ee/api/word/details/264132",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/264132",
+  "frequency_rank": 565,
+  "corpus_count": 12252,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

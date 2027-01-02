@@ -1,0 +1,18 @@
+{
+  "word": "tundma",
+  "word_id": 248150,
+  "meaning_id": 111752,
+  "paradigm_id": 1378344,
+  "forms": {
+    "ma": "tundma",
+    "da": "tunda",
+    "present_sg1": "tunnen"
+  },
+  "definition": "aistinguid (füüsiliselt) vastu võtma, puudutust, temperatuuri, valu, lõhna, maitset, näljatunnet vms tajuma",
+  "api_url": "https://ekilex.ee/api/word/details/248150",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/248150",
+  "frequency_rank": 941,
+  "corpus_count": 6753,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

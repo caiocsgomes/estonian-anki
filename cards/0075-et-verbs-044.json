@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-044",
+  "order": 75,
+  "forms": {
+    "ma": "õppima",
+    "da": "õppida",
+    "present_sg1": "õpin"
+  },
+  "prompt": "Ma ___ eesti keelt. (õppima)",
+  "answer": "õpin — Ma õpin eesti keelt.",
+  "meaning": "to learn, to study",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "261332-125240-1374781.json"
+}

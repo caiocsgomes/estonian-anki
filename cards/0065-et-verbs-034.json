@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-034",
+  "order": 65,
+  "forms": {
+    "ma": "liikuma",
+    "da": "liikuda",
+    "present_sg1": "liigun"
+  },
+  "prompt": "Ma ___ iga päev värskes õhus. (liikuma)",
+  "answer": "liigun — Ma liigun iga päev värskes õhus.",
+  "meaning": "to move",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "1757912-55352-1383532.json"
+}

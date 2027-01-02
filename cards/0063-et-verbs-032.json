@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-032",
+  "order": 63,
+  "forms": {
+    "ma": "uskuma",
+    "da": "uskuda",
+    "present_sg1": "usun"
+  },
+  "prompt": "Ma ___ sinu sõnu. (uskuma)",
+  "answer": "usun — Ma usun sinu sõnu.",
+  "meaning": "to believe",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "251639-115368-1590493.json"
+}

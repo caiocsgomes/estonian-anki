@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-031",
+  "order": 62,
+  "forms": {
+    "ma": "panema",
+    "da": "panna",
+    "present_sg1": "panen"
+  },
+  "prompt": "Ma ___ tassi lauale. (panema)",
+  "answer": "panen — Ma panen tassi lauale.",
+  "meaning": "to put, to place",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "213499-75360-1384849.json"
+}

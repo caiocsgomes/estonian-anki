@@ -1,0 +1,18 @@
+{
+  "word": "hoidma",
+  "word_id": 169776,
+  "meaning_id": 615641,
+  "paradigm_id": 1377611,
+  "forms": {
+    "ma": "hoidma",
+    "da": "hoida",
+    "present_sg1": "hoian"
+  },
+  "definition": "millestki või kellestki kinni pidama, seda haardesse jätma, haardest mitte vabastama",
+  "api_url": "https://ekilex.ee/api/word/details/169776",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/169776",
+  "frequency_rank": 1446,
+  "corpus_count": 4067,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A2"
+}

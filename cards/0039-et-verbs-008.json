@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-008",
+  "order": 39,
+  "forms": {
+    "ma": "vaatama",
+    "da": "vaadata",
+    "present_sg1": "vaatan"
+  },
+  "prompt": "Ma ___ õhtul filmi. (vaatama)",
+  "answer": "vaatan — Ma vaatan õhtul filmi.",
+  "meaning": "to watch, to look at",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "252132-96440-1389396.json"
+}

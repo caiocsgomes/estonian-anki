@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-046",
+  "order": 77,
+  "forms": {
+    "ma": "sõitma",
+    "da": "sõita",
+    "present_sg1": "sõidan"
+  },
+  "prompt": "Ma ___ rongiga Tartusse. (sõitma)",
+  "answer": "sõidan — Ma sõidan rongiga Tartusse.",
+  "meaning": "to drive, to ride, to travel",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "238602-101969-1383241.json"
+}

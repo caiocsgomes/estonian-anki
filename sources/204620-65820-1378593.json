@@ -1,0 +1,18 @@
+{
+  "word": "muretsema",
+  "word_id": 204620,
+  "meaning_id": 65820,
+  "paradigm_id": 1378593,
+  "forms": {
+    "ma": "muretsema",
+    "da": "muretseda",
+    "present_sg1": "muretsen"
+  },
+  "definition": "millegi pärast muret tundma, mingil põhjusel mures olema",
+  "api_url": "https://ekilex.ee/api/word/details/204620",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/204620",
+  "frequency_rank": 1683,
+  "corpus_count": 3381,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A2"
+}

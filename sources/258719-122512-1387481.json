@@ -1,0 +1,18 @@
+{
+  "word": "võtma",
+  "word_id": 258719,
+  "meaning_id": 122512,
+  "paradigm_id": 1387481,
+  "forms": {
+    "ma": "võtma",
+    "da": "võtta",
+    "present_sg1": "võtan"
+  },
+  "definition": "enda kätte (loomade-lindude korral suhu, nokka, küünte vahele vms) toimetama",
+  "api_url": "https://ekilex.ee/api/word/details/258719",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/258719",
+  "frequency_rank": 686,
+  "corpus_count": 9876,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

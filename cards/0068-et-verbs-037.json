@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-037",
+  "order": 68,
+  "forms": {
+    "ma": "lõpetama",
+    "da": "lõpetada",
+    "present_sg1": "lõpetan"
+  },
+  "prompt": "Ma ___ töö kell viis. (lõpetama)",
+  "answer": "lõpetan — Ma lõpetan töö kell viis.",
+  "meaning": "to finish, to end",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "197618-58225-1383329.json"
+}

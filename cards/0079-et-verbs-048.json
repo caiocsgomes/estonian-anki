@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-048",
+  "order": 79,
+  "forms": {
+    "ma": "kasutama",
+    "da": "kasutada",
+    "present_sg1": "kasutan"
+  },
+  "prompt": "Ma ___ tööl arvutit. (kasutama)",
+  "answer": "kasutan — Ma kasutan tööl arvutit.",
+  "meaning": "to use",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "178800-82998-1386416.json"
+}

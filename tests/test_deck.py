@@ -12,7 +12,7 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from build import package
-from common import ROOT, MODEL_ID, anki_note, fields_for, load_notes, model
+from common import ROOT, MODEL_ID, VERB_MODEL_ID, VERB_MODEL_NAME, anki_note, fields_for, is_verb, load_notes, model, verb_model
 import sync
 
 
@@ -25,11 +25,12 @@ class DeckTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             full = root / "all.apkg"
-            package(self.notes, full, model())
+            package(self.notes, full, model(), verb_model())
+            expected_media = {n["image"] for n in self.notes if n.get("image")}
             with zipfile.ZipFile(full) as archive:
                 media = json.loads(archive.read("media"))
-                self.assertEqual(len(media), len({n["image"] for n in self.notes}))
-                self.assertEqual(set(media.values()), {n["image"] for n in self.notes})
+                self.assertEqual(len(media), len(expected_media))
+                self.assertEqual(set(media.values()), expected_media)
                 for key, name in media.items():
                     self.assertEqual(archive.read(key), (ROOT / "media" / name).read_bytes())
                 dbpath = root / "all.db"
@@ -42,11 +43,12 @@ class DeckTests(unittest.TestCase):
                     [r[0] for r in connection.execute("select due from cards order by due")],
                     sorted(note["order"] for note in self.notes),
                 )
-                self.assertEqual({r[1] for r in records}, {MODEL_ID})
+                expected_models = {VERB_MODEL_ID if is_verb(n) else MODEL_ID for n in self.notes}
+                self.assertEqual({r[1] for r in records}, expected_models)
                 by_id = {fields.split("\x1f")[0]: guid for guid, _, fields in records}
             for note in self.notes:
                 single = root / "single.apkg"
-                package([note], single, model())
+                package([note], single, model(), verb_model())
                 with zipfile.ZipFile(single) as archive:
                     dbpath = root / f'{note["id"]}.db'
                     dbpath.write_bytes(archive.read("collection.anki2"))
@@ -220,6 +222,48 @@ class DeckTests(unittest.TestCase):
     def test_template_sync_rejects_unexpected_template_names(self):
         with self.assertRaisesRegex(RuntimeError, "Unexpected Anki templates"):
             sync.sync_templates(lambda action, **params: {"User template": {}})
+
+    def test_verb_validation_and_template_sync(self):
+        verb = next(n for n in self.notes if is_verb(n))
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for name in ("cards", "sources", "media"):
+                (root / name).mkdir()
+            shutil.copyfile(ROOT / "sources" / verb["source"], root / "sources" / verb["source"])
+            bad_prompt = dict(verb, prompt="Ma lähen koju.")
+            path = root / "cards/verb.json"
+            path.write_text(json.dumps(bad_prompt))
+            with self.assertRaisesRegex(ValueError, "verb prompt"):
+                load_notes(root)
+            bad_answer = dict(verb, answer="wrong — Ma lähen täna koju.")
+            path.write_text(json.dumps(bad_answer))
+            with self.assertRaisesRegex(ValueError, "verb answer"):
+                load_notes(root)
+
+        templates = {"Sentence → Estonian Verb": {"Front": "{{Prompt}}", "Back": "{{Answer}}"}}
+        styling = {"css": ".card { font-size: 10px; }"}
+        actions = []
+
+        def call(action, **params):
+            nonlocal templates, styling
+            actions.append(action)
+            if action == "modelTemplates":
+                return templates
+            if action == "modelStyling":
+                return styling
+            if action == "updateModelTemplates":
+                templates = params["model"]["templates"]
+                return None
+            if action == "updateModelStyling":
+                styling = {"css": params["model"]["css"]}
+                return None
+            raise AssertionError(f"Unexpected mutation: {action}")
+
+        sync.sync_templates(call, model_names=[VERB_MODEL_NAME])
+        sync.sync_templates(call, model_names=[VERB_MODEL_NAME])
+        self.assertEqual(actions.count("updateModelTemplates"), 1)
+        self.assertEqual(actions.count("updateModelStyling"), 1)
+        self.assertEqual(set(templates), {"Sentence → Estonian Verb"})
 
 
 if __name__ == "__main__":

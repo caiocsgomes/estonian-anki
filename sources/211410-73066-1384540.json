@@ -1,0 +1,18 @@
+{
+  "word": "ootama",
+  "word_id": 211410,
+  "meaning_id": 73066,
+  "paradigm_id": 1384540,
+  "forms": {
+    "ma": "ootama",
+    "da": "oodata",
+    "present_sg1": "ootan"
+  },
+  "definition": "kuskil viibima, arvestades, et teatud aja möödumisel keegi või miski saabub või toimub",
+  "api_url": "https://ekilex.ee/api/word/details/211410",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/211410",
+  "frequency_rank": 1225,
+  "corpus_count": 4965,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-001",
+  "order": 32,
+  "forms": {
+    "ma": "minema",
+    "da": "minna",
+    "present_sg1": "lähen"
+  },
+  "prompt": "Ma ___ täna koju. (minema)",
+  "answer": "lähen — Ma lähen täna koju.",
+  "meaning": "to go",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "202944-64082-1591073.json"
+}

@@ -1,0 +1,18 @@
+{
+  "word": "elama",
+  "word_id": 163251,
+  "meaning_id": 19907,
+  "paradigm_id": 1567837,
+  "forms": {
+    "ma": "elama",
+    "da": "elada",
+    "present_sg1": "elan"
+  },
+  "definition": "elus olema, eksisteerima, olemas olema",
+  "api_url": "https://ekilex.ee/api/word/details/163251",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/163251",
+  "frequency_rank": 1124,
+  "corpus_count": 5455,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

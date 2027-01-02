@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-040",
+  "order": 71,
+  "forms": {
+    "ma": "muretsema",
+    "da": "muretseda",
+    "present_sg1": "muretsen"
+  },
+  "prompt": "Ma ___ eksami pärast. (muretsema)",
+  "answer": "muretsen — Ma muretsen eksami pärast.",
+  "meaning": "to worry",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "204620-65820-1378593.json"
+}

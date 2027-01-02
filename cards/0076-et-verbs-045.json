@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-045",
+  "order": 76,
+  "forms": {
+    "ma": "kuulama",
+    "da": "kuulata",
+    "present_sg1": "kuulan"
+  },
+  "prompt": "Ma ___ hommikul raadiot. (kuulama)",
+  "answer": "kuulan — Ma kuulan hommikul raadiot.",
+  "meaning": "to listen",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "188463-48007-1383911.json"
+}

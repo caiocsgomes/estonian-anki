@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-010",
+  "order": 41,
+  "forms": {
+    "ma": "teadma",
+    "da": "teada",
+    "present_sg1": "tean"
+  },
+  "prompt": "Ma ___ seda vastust. (teadma)",
+  "answer": "tean — Ma tean seda vastust.",
+  "meaning": "to know",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "242713-106202-1385776.json"
+}

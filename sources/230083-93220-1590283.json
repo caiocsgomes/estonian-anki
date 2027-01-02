@@ -1,0 +1,18 @@
+{
+  "word": "saama",
+  "word_id": 230083,
+  "meaning_id": 93220,
+  "paradigm_id": 1590283,
+  "forms": {
+    "ma": "saama",
+    "da": "saada",
+    "present_sg1": "saan"
+  },
+  "definition": "väljendab millegi tulemist kellegi omaks, omandisse, valdusse või kasutusse",
+  "api_url": "https://ekilex.ee/api/word/details/230083",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/230083",
+  "frequency_rank": 449,
+  "corpus_count": 16428,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

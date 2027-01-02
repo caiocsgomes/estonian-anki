@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-002",
+  "order": 33,
+  "forms": {
+    "ma": "olema",
+    "da": "olla",
+    "present_sg1": "olen"
+  },
+  "prompt": "Ma ___ täna kodus. (olema)",
+  "answer": "olen — Ma olen täna kodus.",
+  "meaning": "to be",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "210896-72535-1591498.json"
+}

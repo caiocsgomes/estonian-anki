@@ -1,0 +1,18 @@
+{
+  "word": "kohtuma",
+  "word_id": 183338,
+  "meaning_id": 42047,
+  "paradigm_id": 1387691,
+  "forms": {
+    "ma": "kohtuma",
+    "da": "kohtuda",
+    "present_sg1": "kohtun"
+  },
+  "definition": "kellegagi ettekavatsetult (vahel ka juhuslikult) kokku saama",
+  "api_url": "https://ekilex.ee/api/word/details/183338",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/183338",
+  "frequency_rank": 1793,
+  "corpus_count": 3131,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

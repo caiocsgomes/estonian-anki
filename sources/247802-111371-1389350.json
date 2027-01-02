@@ -1,0 +1,18 @@
+{
+  "word": "tulema",
+  "word_id": 247802,
+  "meaning_id": 111371,
+  "paradigm_id": 1389350,
+  "forms": {
+    "ma": "tulema",
+    "da": "tulla",
+    "present_sg1": "tulen"
+  },
+  "definition": "lähenedes, lähemale liikuma",
+  "api_url": "https://ekilex.ee/api/word/details/247802",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/247802",
+  "frequency_rank": 738,
+  "corpus_count": 9002,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

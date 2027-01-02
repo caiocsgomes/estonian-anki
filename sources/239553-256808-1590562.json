@@ -1,0 +1,18 @@
+{
+  "word": "sööma",
+  "word_id": 239553,
+  "meaning_id": 256808,
+  "paradigm_id": 1590562,
+  "forms": {
+    "ma": "sööma",
+    "da": "süüa",
+    "present_sg1": "söön"
+  },
+  "definition": "midagi toiduks tarvitades suhu panema, mäluma ja alla neelama, toitu manustama",
+  "api_url": "https://ekilex.ee/api/word/details/239553",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/239553",
+  "frequency_rank": 1140,
+  "corpus_count": 5372,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

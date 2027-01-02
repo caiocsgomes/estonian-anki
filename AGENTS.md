@@ -24,22 +24,43 @@
 
 ## Supported cards
 
-- The current template supports pictured nouns and adjectives with three singular case forms.
-- Use one clear image that identifies the intended word and meaning.
-- Do not force verbs, sentences, or indeclinable words into this template.
+- `Estonian Q-A-Context` supports pictured nouns and adjectives with three singular case forms.
+- `Estonian Verb Sentence` supports verb conjugation cards in short Estonian sentences.
+- Do not mix card types in the same Anki note type.
 - Ask for the desired answer forms and prompt before adding another card type.
-- Do not change the existing template to introduce another card type.
-- If a word has no suitable image, ask for one or obtain an attributed image separately.
+- If a pictured noun or adjective has no suitable image, ask for one or obtain an attributed image separately.
 
-### Verb card recommendation
+### Verb cards
 
 - Follow the [*Fluent Forever* approach to verb conjugation](https://blog.fluent-forever.com/how-to-learn-verb-conjugations): learn verb forms in sentences.
-- Use one short Estonian sentence with one blank on the front.
-- Give the `-ma` form as a hint when the card tests conjugation.
-- Show the missing verb form and the complete sentence on the back.
-- Use a picture as an optional clue. A clear action picture can help teach a verb's meaning.
-- Example front: `Ma ___ iga päev kohvi. (jooma)`
-- Example back: `joon — Ma joon iga päev kohvi.`
+- Use one short Estonian sentence with one blank (`___`) and the `-ma` infinitive hint on the front.
+- Show the missing verb form and the complete sentence on the back (`<form> — <sentence>`).
+- Show the English meaning and principal parts (`-ma`, `-da`, `ma`-present) in Context on the back.
+- Keep `image` optional for verb notes.
+- Use `estonian::verbs` as the topic tag and `et-verbs-<sequence>` as the stable ID.
+- Example front: `Ma ___ täna koju. (minema)`
+- Example back: `lähen — Ma lähen täna koju.`
+- Example context: `to go · minema, minna, lähen`
+
+Verb note JSON schema:
+
+```json
+{
+  "type": "verb",
+  "id": "et-verbs-001",
+  "order": 32,
+  "forms": {
+    "ma": "<Sup value>",
+    "da": "<Inf value>",
+    "present_sg1": "<IndPrSg1 value>"
+  },
+  "prompt": "Ma ___ täna koju. (minema)",
+  "answer": "lähen — Ma lähen täna koju.",
+  "meaning": "to go",
+  "tags": ["estonian::verbs"],
+  "source": "<word_id>-<meaning_id>-<paradigm_id>.json"
+}
+```
 
 ## Card rules
 

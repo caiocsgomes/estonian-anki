@@ -1,0 +1,18 @@
+{
+  "word": "jätma",
+  "word_id": 175437,
+  "meaning_id": 33053,
+  "paradigm_id": 1387507,
+  "forms": {
+    "ma": "jätma",
+    "da": "jätta",
+    "present_sg1": "jätan"
+  },
+  "definition": "mingis kohas, seisundis või olukorras (edasi) olla laskma",
+  "api_url": "https://ekilex.ee/api/word/details/175437",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/175437",
+  "frequency_rank": 1897,
+  "corpus_count": 2929,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A2"
+}

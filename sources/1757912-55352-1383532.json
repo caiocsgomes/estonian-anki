@@ -1,0 +1,18 @@
+{
+  "word": "liikuma",
+  "word_id": 1757912,
+  "meaning_id": 55352,
+  "paradigm_id": 1383532,
+  "forms": {
+    "ma": "liikuma",
+    "da": "liikuda",
+    "present_sg1": "liigun"
+  },
+  "definition": "(üks kord või korduvalt, üldse) oma asendit või asukohta muutma, mitte paigal seisma (nt käima, sõitma)",
+  "api_url": "https://ekilex.ee/api/word/details/1757912",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/1757912",
+  "frequency_rank": 1476,
+  "corpus_count": 3973,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

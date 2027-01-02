@@ -1,0 +1,18 @@
+{
+  "word": "viima",
+  "word_id": 256523,
+  "meaning_id": 120298,
+  "paradigm_id": 1389426,
+  "forms": {
+    "ma": "viima",
+    "da": "viia",
+    "present_sg1": "viin"
+  },
+  "definition": "midagi või kedagi toimetama kusagilt kuhugi, kellelegi või ära",
+  "api_url": "https://ekilex.ee/api/word/details/256523",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/256523",
+  "frequency_rank": 1370,
+  "corpus_count": 4355,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

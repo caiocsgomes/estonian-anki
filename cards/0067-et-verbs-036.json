@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-036",
+  "order": 67,
+  "forms": {
+    "ma": "surema",
+    "da": "surra",
+    "present_sg1": "suren"
+  },
+  "prompt": "Ma ___ naeru kätte. (surema)",
+  "answer": "suren — Ma suren naeru kätte.",
+  "meaning": "to die",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "237543-179594-1389270.json"
+}

@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-005",
+  "order": 36,
+  "forms": {
+    "ma": "rääkima",
+    "da": "rääkida",
+    "present_sg1": "räägin"
+  },
+  "prompt": "Ma ___ eesti keelt. (rääkima)",
+  "answer": "räägin — Ma räägin eesti keelt.",
+  "meaning": "to speak, to talk",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "229649-48760-1387668.json"
+}

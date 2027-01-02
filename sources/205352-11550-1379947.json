@@ -1,0 +1,18 @@
+{
+  "word": "mõtlema",
+  "word_id": 205352,
+  "meaning_id": 11550,
+  "paradigm_id": 1379947,
+  "forms": {
+    "ma": "mõtlema",
+    "da": "mõelda",
+    "present_sg1": "mõtlen"
+  },
+  "definition": "mõistuse abil seoseid leidma ja järeldusi tegema (nt mingi probleemi lahendamiseks, selguse saamiseks)",
+  "api_url": "https://ekilex.ee/api/word/details/205352",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/205352",
+  "frequency_rank": 1075,
+  "corpus_count": 5786,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

@@ -1,0 +1,18 @@
+{
+  "word": "sõitma",
+  "word_id": 238602,
+  "meaning_id": 101969,
+  "paradigm_id": 1383241,
+  "forms": {
+    "ma": "sõitma",
+    "da": "sõita",
+    "present_sg1": "sõidan"
+  },
+  "definition": "mingi sõiduvahendiga (edasi) liikuma (ise sõiduvahendit juhtides või reisijana)",
+  "api_url": "https://ekilex.ee/api/word/details/238602",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/238602",
+  "frequency_rank": 2018,
+  "corpus_count": 2720,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-035",
+  "order": 66,
+  "forms": {
+    "ma": "mängima",
+    "da": "mängida",
+    "present_sg1": "mängin"
+  },
+  "prompt": "Ma ___ sõbraga malet. (mängima)",
+  "answer": "mängin — Ma mängin sõbraga malet.",
+  "meaning": "to play",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "205835-67080-1388219.json"
+}

@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-029",
+  "order": 60,
+  "forms": {
+    "ma": "viima",
+    "da": "viia",
+    "present_sg1": "viin"
+  },
+  "prompt": "Ma ___ kirja posti. (viima)",
+  "answer": "viin — Ma viin kirja posti.",
+  "meaning": "to take, to carry away",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "256523-120298-1389426.json"
+}

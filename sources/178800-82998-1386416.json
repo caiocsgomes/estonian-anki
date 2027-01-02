@@ -1,0 +1,18 @@
+{
+  "word": "kasutama",
+  "word_id": 178800,
+  "meaning_id": 82998,
+  "paradigm_id": 1386416,
+  "forms": {
+    "ma": "kasutama",
+    "da": "kasutada",
+    "present_sg1": "kasutan"
+  },
+  "definition": "mingit eset, seadet, materjali vm vahendit teataval otstarbel rakendama, selle abil midagi tegema",
+  "api_url": "https://ekilex.ee/api/word/details/178800",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/178800",
+  "frequency_rank": 2064,
+  "corpus_count": 2652,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

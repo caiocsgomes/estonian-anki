@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-011",
+  "order": 42,
+  "forms": {
+    "ma": "tulema",
+    "da": "tulla",
+    "present_sg1": "tulen"
+  },
+  "prompt": "Ma ___ homme tagasi. (tulema)",
+  "answer": "tulen — Ma tulen homme tagasi.",
+  "meaning": "to come",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "247802-111371-1389350.json"
+}

@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-047",
+  "order": 78,
+  "forms": {
+    "ma": "jõudma",
+    "da": "jõuda",
+    "present_sg1": "jõuan"
+  },
+  "prompt": "Ma ___ täna kõik ära teha. (jõudma)",
+  "answer": "jõuan — Ma jõuan täna kõik ära teha.",
+  "meaning": "to manage, to reach",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "174965-32493-1387417.json"
+}

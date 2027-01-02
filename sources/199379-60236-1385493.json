@@ -1,0 +1,18 @@
+{
+  "word": "magama",
+  "word_id": 199379,
+  "meaning_id": 60236,
+  "paradigm_id": 1385493,
+  "forms": {
+    "ma": "magama",
+    "da": "magada",
+    "present_sg1": "magan"
+  },
+  "definition": "uneseisundis olema, mitte ärkvel olema",
+  "api_url": "https://ekilex.ee/api/word/details/199379",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/199379",
+  "frequency_rank": 774,
+  "corpus_count": 8389,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

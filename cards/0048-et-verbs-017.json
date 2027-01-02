@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-017",
+  "order": 48,
+  "forms": {
+    "ma": "andma",
+    "da": "anda",
+    "present_sg1": "annan"
+  },
+  "prompt": "Ma ___ sulle raamatu. (andma)",
+  "answer": "annan — Ma annan sulle raamatu.",
+  "meaning": "to give",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "157251-13171-1386871.json"
+}

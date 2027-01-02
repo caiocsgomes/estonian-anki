@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-033",
+  "order": 64,
+  "forms": {
+    "ma": "hoidma",
+    "da": "hoida",
+    "present_sg1": "hoian"
+  },
+  "prompt": "Ma ___ ust lahti. (hoidma)",
+  "answer": "hoian — Ma hoian ust lahti.",
+  "meaning": "to hold, to keep",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "169776-615641-1377611.json"
+}

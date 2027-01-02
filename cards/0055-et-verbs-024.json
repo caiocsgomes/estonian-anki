@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-024",
+  "order": 55,
+  "forms": {
+    "ma": "ootama",
+    "da": "oodata",
+    "present_sg1": "ootan"
+  },
+  "prompt": "Ma ___ bussi peatuses. (ootama)",
+  "answer": "ootan — Ma ootan bussi peatuses.",
+  "meaning": "to wait",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "211410-73066-1384540.json"
+}

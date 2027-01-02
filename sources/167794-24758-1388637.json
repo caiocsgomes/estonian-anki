@@ -1,0 +1,18 @@
+{
+  "word": "hakkama",
+  "word_id": 167794,
+  "meaning_id": 24758,
+  "paradigm_id": 1388637,
+  "forms": {
+    "ma": "hakkama",
+    "da": "hakata",
+    "present_sg1": "hakkan"
+  },
+  "definition": "mingi tegevuse juurde asuma",
+  "api_url": "https://ekilex.ee/api/word/details/167794",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/167794",
+  "frequency_rank": 313,
+  "corpus_count": 25078,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

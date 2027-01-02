@@ -1,0 +1,18 @@
+{
+  "word": "helistama",
+  "word_id": 168911,
+  "meaning_id": 48675,
+  "paradigm_id": 1384780,
+  "forms": {
+    "ma": "helistama",
+    "da": "helistada",
+    "present_sg1": "helistan"
+  },
+  "definition": "kellegagi telefoni teel ühendust võtma, telefonikõnet võtma",
+  "api_url": "https://ekilex.ee/api/word/details/168911",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/168911",
+  "frequency_rank": 1919,
+  "corpus_count": 2892,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

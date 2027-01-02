@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-016",
+  "order": 47,
+  "forms": {
+    "ma": "tundma",
+    "da": "tunda",
+    "present_sg1": "tunnen"
+  },
+  "prompt": "Ma ___ külma tuult. (tundma)",
+  "answer": "tunnen — Ma tunnen külma tuult.",
+  "meaning": "to feel",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "248150-111752-1378344.json"
+}

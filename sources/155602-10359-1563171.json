@@ -1,0 +1,18 @@
+{
+  "word": "aitama",
+  "word_id": 155602,
+  "meaning_id": 10359,
+  "paradigm_id": 1563171,
+  "forms": {
+    "ma": "aitama",
+    "da": "aidata",
+    "present_sg1": "aitan"
+  },
+  "definition": "kellelegi abi osutama, nõu, jõuga vm moel abiks või toeks olema",
+  "api_url": "https://ekilex.ee/api/word/details/155602",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/155602",
+  "frequency_rank": 1382,
+  "corpus_count": 4316,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

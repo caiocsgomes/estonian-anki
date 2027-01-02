@@ -1,0 +1,18 @@
+{
+  "word": "tunnistama",
+  "word_id": 248243,
+  "meaning_id": 111865,
+  "paradigm_id": 1387759,
+  "forms": {
+    "ma": "tunnistama",
+    "da": "tunnistada",
+    "present_sg1": "tunnistan"
+  },
+  "definition": "midagi omaks, tõeks, õigeks võtma (ja seda ütlema)",
+  "api_url": "https://ekilex.ee/api/word/details/248243",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/248243",
+  "frequency_rank": 2115,
+  "corpus_count": 2579,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "B1"
+}

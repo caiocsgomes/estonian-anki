@@ -1,0 +1,18 @@
+{
+  "word": "lõpetama",
+  "word_id": 197618,
+  "meaning_id": 58225,
+  "paradigm_id": 1383329,
+  "forms": {
+    "ma": "lõpetama",
+    "da": "lõpetada",
+    "present_sg1": "lõpetan"
+  },
+  "definition": "midagi valmis või lõpuni tegema",
+  "api_url": "https://ekilex.ee/api/word/details/197618",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/197618",
+  "frequency_rank": 1610,
+  "corpus_count": 3587,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

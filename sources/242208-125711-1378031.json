@@ -1,0 +1,18 @@
+{
+  "word": "tapma",
+  "word_id": 242208,
+  "meaning_id": 125711,
+  "paradigm_id": 1378031,
+  "forms": {
+    "ma": "tapma",
+    "da": "tappa",
+    "present_sg1": "tapan"
+  },
+  "definition": "kelleltki elu võtma",
+  "api_url": "https://ekilex.ee/api/word/details/242208",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/242208",
+  "frequency_rank": 1154,
+  "corpus_count": 5309,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "B1"
+}

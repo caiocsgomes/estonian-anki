@@ -1,0 +1,18 @@
+{
+  "word": "panema",
+  "word_id": 213499,
+  "meaning_id": 75360,
+  "paradigm_id": 1384849,
+  "forms": {
+    "ma": "panema",
+    "da": "panna",
+    "present_sg1": "panen"
+  },
+  "definition": "hrl käeliigutusega midagi kuskile, mingisse kohta asetama",
+  "api_url": "https://ekilex.ee/api/word/details/213499",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/213499",
+  "frequency_rank": 1393,
+  "corpus_count": 4282,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

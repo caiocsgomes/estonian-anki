@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-038",
+  "order": 69,
+  "forms": {
+    "ma": "küsima",
+    "da": "küsida",
+    "present_sg1": "küsin"
+  },
+  "prompt": "Ma ___ õpetajalt nõu. (küsima)",
+  "answer": "küsin — Ma küsin õpetajalt nõu.",
+  "meaning": "to ask",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "191372-51270-1377654.json"
+}

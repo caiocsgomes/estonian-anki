@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-022",
+  "order": 53,
+  "forms": {
+    "ma": "lahkuma",
+    "da": "lahkuda",
+    "present_sg1": "lahkun"
+  },
+  "prompt": "Ma ___ kodust kell kaheksa. (lahkuma)",
+  "answer": "lahkun — Ma lahkun kodust kell kaheksa.",
+  "meaning": "to leave, to depart",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "192064-52062-1387427.json"
+}

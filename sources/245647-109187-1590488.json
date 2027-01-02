@@ -1,0 +1,18 @@
+{
+  "word": "tooma",
+  "word_id": 245647,
+  "meaning_id": 109187,
+  "paradigm_id": 1590488,
+  "forms": {
+    "ma": "tooma",
+    "da": "tuua",
+    "present_sg1": "toon"
+  },
+  "definition": "kedagi või midagi kellelegi või kuhugi toimetama (kaugemalt lähemale)",
+  "api_url": "https://ekilex.ee/api/word/details/245647",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/245647",
+  "frequency_rank": 1675,
+  "corpus_count": 3408,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

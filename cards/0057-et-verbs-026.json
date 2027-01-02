@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-026",
+  "order": 57,
+  "forms": {
+    "ma": "maksma",
+    "da": "maksta",
+    "present_sg1": "maksan"
+  },
+  "prompt": "Ma ___ kaardiga. (maksma)",
+  "answer": "maksan — Ma maksan kaardiga.",
+  "meaning": "to pay",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "200188-80434-1378443.json"
+}

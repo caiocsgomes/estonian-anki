@@ -46,13 +46,14 @@ def main():
     else:
         result = []
         for note in notes:
-            text = " ".join([*note["forms"].values(), note["context"]])
+            context = note.get("context") or note.get("meaning", "")
+            text = " ".join([*note["forms"].values(), context, note.get("prompt", "")])
             if args.command == "find" and args.text.casefold() not in text.casefold():
                 continue
             source = json.loads((ROOT / "sources" / note["source"]).read_text())
             result.append({
                 "id": note["id"], "order": note["order"], "forms": note["forms"],
-                "context": note["context"], "word_id": source["word_id"],
+                "context": context, "word_id": source["word_id"],
                 "meaning_id": source["meaning_id"], "source": note["source"],
             })
     print(json.dumps(result, ensure_ascii=False, indent=2))

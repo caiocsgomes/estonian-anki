@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-015",
+  "order": 46,
+  "forms": {
+    "ma": "otsima",
+    "da": "otsida",
+    "present_sg1": "otsin"
+  },
+  "prompt": "Ma ___ oma telefoni. (otsima)",
+  "answer": "otsin — Ma otsin oma telefoni.",
+  "meaning": "to look for, to search",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "212168-73868-1590440.json"
+}

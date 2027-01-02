@@ -1,0 +1,18 @@
+{
+  "word": "tegema",
+  "word_id": 243200,
+  "meaning_id": 106698,
+  "paradigm_id": 1590282,
+  "forms": {
+    "ma": "tegema",
+    "da": "teha",
+    "present_sg1": "teen"
+  },
+  "definition": "midagi valmistama, tekitama, looma",
+  "api_url": "https://ekilex.ee/api/word/details/243200",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/243200",
+  "frequency_rank": 217,
+  "corpus_count": 37904,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

@@ -1,0 +1,18 @@
+{
+  "word": "olema",
+  "word_id": 210896,
+  "meaning_id": 72535,
+  "paradigm_id": 1591498,
+  "forms": {
+    "ma": "olema",
+    "da": "olla",
+    "present_sg1": "olen"
+  },
+  "definition": "väljendab kellegi või millegi eksisteerimise, olemasolu fakti",
+  "api_url": "https://ekilex.ee/api/word/details/210896",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/210896",
+  "frequency_rank": 133,
+  "corpus_count": 60768,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

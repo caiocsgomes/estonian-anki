@@ -1,0 +1,18 @@
+{
+  "word": "minema",
+  "word_id": 202944,
+  "meaning_id": 64082,
+  "paradigm_id": 1591073,
+  "forms": {
+    "ma": "minema",
+    "da": "minna",
+    "present_sg1": "lähen"
+  },
+  "definition": "(eemaldudes) liikuma (käima, sõitma vms)",
+  "api_url": "https://ekilex.ee/api/word/details/202944",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/202944",
+  "frequency_rank": 109,
+  "corpus_count": 71756,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

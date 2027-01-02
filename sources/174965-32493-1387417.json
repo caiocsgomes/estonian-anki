@@ -1,0 +1,18 @@
+{
+  "word": "jõudma",
+  "word_id": 174965,
+  "meaning_id": 32493,
+  "paradigm_id": 1387417,
+  "forms": {
+    "ma": "jõudma",
+    "da": "jõuda",
+    "present_sg1": "jõuan"
+  },
+  "definition": "millekski võimeline, suuteline olema",
+  "api_url": "https://ekilex.ee/api/word/details/174965",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/174965",
+  "frequency_rank": 2045,
+  "corpus_count": 2687,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A2"
+}

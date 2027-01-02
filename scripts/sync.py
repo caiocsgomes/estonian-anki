@@ -9,7 +9,15 @@ from urllib.error import URLError
 from urllib.request import Request, urlopen
 
 from build import build
-from common import ROOT, MODEL_NAME, fields_for, load_notes
+from common import (
+    ROOT,
+    MODEL_NAME,
+    VERB_MODEL_NAME,
+    fields_for,
+    load_notes,
+    model_name_for,
+    note_label,
+)
 
 ENDPOINT = "http://127.0.0.1:8765"
 STATE = Path(os.environ.get("ANKI_STATE_DIR", str(ROOT / ".state"))).expanduser() / "anki.json"
@@ -37,7 +45,8 @@ def inspect(notes, state, call=None):
     operations = []
     for note in notes:
         desired = fields_for(note)
-        ids = call("findNotes", query=f'"note:{MODEL_NAME}" StableID:{note["id"]}')
+        mname = model_name_for(note)
+        ids = call("findNotes", query=f'"note:{mname}" StableID:{note["id"]}')
         if len(ids) > 1:
             raise RuntimeError(f'Duplicate Anki notes: {note["id"]}')
         if not ids:
@@ -55,28 +64,46 @@ def inspect(notes, state, call=None):
     return operations
 
 
-def sync_templates(call=None):
-    """Update the existing template without changing its name or position."""
+def _template_spec(model_name):
+    if model_name == VERB_MODEL_NAME:
+        return (
+            {
+                "Sentence → Estonian Verb": {
+                    "Front": (ROOT / "templates/verb_front.html").read_text(),
+                    "Back": (ROOT / "templates/verb_back.html").read_text(),
+                }
+            },
+            (ROOT / "templates/verb_style.css").read_text(),
+        )
+    return (
+        {
+            "Picture → Estonian": {
+                "Front": (ROOT / "templates/front.html").read_text(),
+                "Back": (ROOT / "templates/back.html").read_text(),
+            }
+        },
+        (ROOT / "templates/style.css").read_text(),
+    )
+
+
+def sync_templates(call=None, model_names=None):
+    """Update existing templates without changing their names or positions."""
     call = call or api
-    desired = {
-        "Picture → Estonian": {
-            "Front": (ROOT / "templates/front.html").read_text(),
-            "Back": (ROOT / "templates/back.html").read_text(),
-        }
-    }
-    current = call("modelTemplates", modelName=MODEL_NAME)
-    if set(current) != set(desired):
-        raise RuntimeError("Unexpected Anki templates. Keep the existing template names and order.")
-    if current != desired:
-        call("updateModelTemplates", model={"name": MODEL_NAME, "templates": desired})
-    css = (ROOT / "templates/style.css").read_text()
-    if call("modelStyling", modelName=MODEL_NAME)["css"] != css:
-        call("updateModelStyling", model={"name": MODEL_NAME, "css": css})
-    if (
-        call("modelTemplates", modelName=MODEL_NAME) != desired
-        or call("modelStyling", modelName=MODEL_NAME)["css"] != css
-    ):
-        raise RuntimeError("Anki template verification failed")
+    names = model_names if model_names is not None else [MODEL_NAME]
+    for model_name in names:
+        desired, css = _template_spec(model_name)
+        current = call("modelTemplates", modelName=model_name)
+        if set(current) != set(desired):
+            raise RuntimeError("Unexpected Anki templates. Keep the existing template names and order.")
+        if current != desired:
+            call("updateModelTemplates", model={"name": model_name, "templates": desired})
+        if call("modelStyling", modelName=model_name)["css"] != css:
+            call("updateModelStyling", model={"name": model_name, "css": css})
+        if (
+            call("modelTemplates", modelName=model_name) != desired
+            or call("modelStyling", modelName=model_name)["css"] != css
+        ):
+            raise RuntimeError("Anki template verification failed")
 
 
 def save_state(state):
@@ -109,17 +136,18 @@ def main():
         print(f"Recorded {len(existing)} matching notes as the local baseline. Anki was not changed.")
         return
     for note, nid, desired in operations:
-        print(f'{"Existing" if nid else "New"}: {note["id"]} — {note["forms"]["nominative"]}')
+        print(f'{"Existing" if nid else "New"}: {note["id"]} — {note_label(note)}')
     if not args.apply:
         print("Preview only. --apply synchronizes note content, templates, and styling.")
         return
     build()
     for note, nid, desired in operations:
+        mname = model_name_for(note)
         if nid is None:
             # Package import preserves the same GUID used in manual imports.
             path = ROOT / "dist/sequence" / f'{note["order"]:02d}-{note["id"]}.apkg'
             api("importPackage", path=str(path))
-            ids = api("findNotes", query=f'"note:{MODEL_NAME}" StableID:{note["id"]}')
+            ids = api("findNotes", query=f'"note:{mname}" StableID:{note["id"]}')
             if len(ids) != 1:
                 raise RuntimeError(f'Could not confirm imported note: {note["id"]}')
             nid = ids[0]
@@ -131,14 +159,15 @@ def main():
                 raise RuntimeError(f'Anki changed during sync: {note["id"]}')
             if current != desired:
                 api("updateNoteFields", note={"id": nid, "fields": desired})
-        media = ROOT / "media" / note["image"]
-        stored = api(
-            "storeMediaFile",
-            filename=note["image"],
-            data=base64.b64encode(media.read_bytes()).decode("ascii"),
-        )
-        if stored != note["image"]:
-            raise RuntimeError(f'Unexpected media filename: {stored}')
+        if note.get("image"):
+            media = ROOT / "media" / note["image"]
+            stored = api(
+                "storeMediaFile",
+                filename=note["image"],
+                data=base64.b64encode(media.read_bytes()).decode("ascii"),
+            )
+            if stored != note["image"]:
+                raise RuntimeError(f'Unexpected media filename: {stored}')
         api("addTags", notes=[nid], tags=" ".join(note["tags"]))
         remote = api("notesInfo", notes=[nid])[0]
         actual = {k: v["value"] for k, v in remote["fields"].items()}
@@ -146,7 +175,8 @@ def main():
             raise RuntimeError(f'Anki verification failed: {note["id"]}')
         state[note["id"]] = desired
         save_state(state)
-    sync_templates()
+    active_models = sorted({model_name_for(note) for note in notes})
+    sync_templates(model_names=active_models)
     print(f"Verified {len(operations)} notes and their templates in Anki. Review scheduling was not changed.")
 
 

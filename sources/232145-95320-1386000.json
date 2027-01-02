@@ -1,0 +1,18 @@
+{
+  "word": "seisma",
+  "word_id": 232145,
+  "meaning_id": 95320,
+  "paradigm_id": 1386000,
+  "forms": {
+    "ma": "seisma",
+    "da": "seista",
+    "present_sg1": "seisan"
+  },
+  "definition": "(inimeste, loomade kohta:) püstiasendis hrl jalgadele toetudes ühe koha peal paigal olema",
+  "api_url": "https://ekilex.ee/api/word/details/232145",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/232145",
+  "frequency_rank": 1330,
+  "corpus_count": 4483,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}

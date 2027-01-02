@@ -1,0 +1,17 @@
+{
+  "type": "verb",
+  "id": "et-verbs-043",
+  "order": 74,
+  "forms": {
+    "ma": "helistama",
+    "da": "helistada",
+    "present_sg1": "helistan"
+  },
+  "prompt": "Ma ___ õhtul emale. (helistama)",
+  "answer": "helistan — Ma helistan õhtul emale.",
+  "meaning": "to call (by phone)",
+  "tags": [
+    "estonian::verbs"
+  ],
+  "source": "168911-48675-1384780.json"
+}

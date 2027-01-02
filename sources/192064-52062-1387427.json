@@ -1,0 +1,18 @@
+{
+  "word": "lahkuma",
+  "word_id": 192064,
+  "meaning_id": 52062,
+  "paradigm_id": 1387427,
+  "forms": {
+    "ma": "lahkuma",
+    "da": "lahkuda",
+    "present_sg1": "lahkun"
+  },
+  "definition": "kuskilt, mingist kohast, kellegi juurest ära minema (ajutiselt või lõplikult)",
+  "api_url": "https://ekilex.ee/api/word/details/192064",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/192064",
+  "frequency_rank": 1144,
+  "corpus_count": 5349,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "B1"
+}

@@ -1,0 +1,17 @@
+{
+  "word": "põlema",
+  "word_id": 222682,
+  "meaning_id": 85450,
+  "paradigm_id": 1383256,
+  "forms": {
+    "ma": "põlema",
+    "da": "põleda",
+    "present_sg1": "põlen"
+  },
+  "definition": "kütust vm materjali lagundades leeke (või leeki) ja soojust andma, ka materjali lagunemise kohta selles protsessis",
+  "api_url": "https://ekilex.ee/api/word/details/222682",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/222682",
+  "frequency_rank": 2159,
+  "corpus_count": 2522,
+  "checked_on": "2027-01-02"
+}

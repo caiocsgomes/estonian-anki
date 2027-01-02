@@ -1,0 +1,18 @@
+{
+  "word": "kuulama",
+  "word_id": 188463,
+  "meaning_id": 48007,
+  "paradigm_id": 1383911,
+  "forms": {
+    "ma": "kuulama",
+    "da": "kuulata",
+    "present_sg1": "kuulan"
+  },
+  "definition": "kuulmise teel midagi jälgima",
+  "api_url": "https://ekilex.ee/api/word/details/188463",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/188463",
+  "frequency_rank": 2005,
+  "corpus_count": 2747,
+  "checked_on": "2027-01-02",
+  "proficiency_level": "A1"
+}
