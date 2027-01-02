@@ -102,13 +102,14 @@ Manual package imports use Anki's own update rules instead of this conflict chec
 | `templates/` | Front, back, and styling |
 | `sources/` | Dictionary references and meaning evidence |
 | `docs/ekilex.md` | API commands, available data, and limitations |
+| `wordfreq/data/est_frequency_ranked.tsv` | Ranked Estonian word frequencies |
 | `media/` | Pictures embedded in the packages |
 | `scripts/` | Validation, download, build, and synchronization |
 | `tests/` | Package and update checks |
 | `dist/` | Generated import packages and preview |
 | `Makefile` | Setup, checks, builds, and synchronization commands |
 
-Git tracks the card data, source evidence, pictures, templates, scripts, and tests.
+Git tracks the card data, source evidence, frequency data, pictures, templates, scripts, and tests.
 Git ignores `.venv/`, `dist/`, `.state/`, and `.env` files.
 Rebuild `dist/` after cloning the repository.
 
@@ -151,3 +152,5 @@ Image rights remain with their respective owners; this repository does not assig
 Ekilex requests use the `ekilex-api-key` header.
 No API key is needed to build these checked-in notes.
 Keep any future API key in `EKILEX_API_KEY`, outside Git.
+
+Word frequencies in `wordfreq/data/est_frequency_ranked.tsv` come from [Estonian-Wordlist-Enriched-Ekilex](https://github.com/KristjanPikhof/Estonian-Wordlist-Enriched-Ekilex).

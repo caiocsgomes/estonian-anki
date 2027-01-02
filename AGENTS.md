@@ -63,6 +63,13 @@
 - Use `estonian::<topic>` tags, such as `estonian::food`.
 - Existing kitchen notes retain their IDs and tags.
 
+## Word frequency
+
+- `wordfreq/data/est_frequency_ranked.tsv` lists ranked Estonian words from [Estonian-Wordlist-Enriched-Ekilex](https://github.com/KristjanPikhof/Estonian-Wordlist-Enriched-Ekilex).
+- The file uses tab-separated columns: `word`, `rank`, and `corpus_count`.
+- Use this file to select high-frequency Estonian words when planning new cards.
+- Verify selected words, meanings, and forms with Ekilex before creating notes.
+
 ## Create or edit notes
 
 1. Search the inventory with `.venv/bin/python scripts/notes.py find "<word or English meaning>"`.
