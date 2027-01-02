@@ -12,7 +12,7 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from build import package
-from common import ROOT, MODEL_ID, VERB_MODEL_ID, VERB_MODEL_NAME, anki_note, fields_for, is_verb, load_notes, model, verb_model
+from common import ROOT, DECK_ID, VERB_DECK_ID, MODEL_ID, VERB_MODEL_ID, VERB_MODEL_NAME, anki_note, fields_for, is_verb, load_notes, model, verb_model
 import sync
 
 
@@ -45,6 +45,8 @@ class DeckTests(unittest.TestCase):
                 )
                 expected_models = {VERB_MODEL_ID if is_verb(n) else MODEL_ID for n in self.notes}
                 self.assertEqual({r[1] for r in records}, expected_models)
+                expected_decks = {VERB_DECK_ID if is_verb(n) else DECK_ID for n in self.notes}
+                self.assertEqual({r[0] for r in connection.execute("select did from cards")}, expected_decks)
                 by_id = {fields.split("\x1f")[0]: guid for guid, _, fields in records}
             for note in self.notes:
                 single = root / "single.apkg"

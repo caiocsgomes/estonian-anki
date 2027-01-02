@@ -134,9 +134,9 @@ On this computer, load it from `~/.config/.credentials.sh` as described in `docs
 .venv/bin/python scripts/ekilex.py search "lusikas"
 ```
 
-The repository supports two card formats in `Languages::Eesti`:
-- Pictured nouns and adjectives (`Estonian Q-A-Context`), with three singular case forms.
-- Verb sentences (`Estonian Verb Sentence`), with a fill-in-the-blank sentence, `-ma` hint, and principal parts.
+The repository supports two card formats:
+- Pictured nouns and adjectives (`Estonian Q-A-Context`) in `Languages::Eesti`, with three singular case forms and `estonian::<topic>` tags.
+- Verb sentences (`Estonian Verb Sentence`) in `Languages::Eesti::Verbs`, with a fill-in-the-blank sentence, `-ma` hint, principal parts, and no topic tags.
 
 Other card types need a separately agreed format.
 The agent must ask before introducing another format.

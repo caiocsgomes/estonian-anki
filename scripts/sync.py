@@ -13,6 +13,7 @@ from common import (
     ROOT,
     MODEL_NAME,
     VERB_MODEL_NAME,
+    deck_for,
     fields_for,
     load_notes,
     model_name_for,
@@ -168,8 +169,17 @@ def main():
             )
             if stored != note["image"]:
                 raise RuntimeError(f'Unexpected media filename: {stored}')
-        api("addTags", notes=[nid], tags=" ".join(note["tags"]))
+        if note["tags"]:
+            api("addTags", notes=[nid], tags=" ".join(note["tags"]))
+        _, target_deck = deck_for(note)
         remote = api("notesInfo", notes=[nid])[0]
+        card_ids = remote.get("cards") or []
+        if card_ids:
+            cards_info = api("cardsInfo", cards=card_ids)
+            wrong_deck = [c["cardId"] for c in cards_info if c.get("deckName") != target_deck]
+            if wrong_deck:
+                api("createDeck", deck=target_deck)
+                api("changeDeck", cards=wrong_deck, deck=target_deck)
         actual = {k: v["value"] for k, v in remote["fields"].items()}
         if actual != desired:
             raise RuntimeError(f'Anki verification failed: {note["id"]}')

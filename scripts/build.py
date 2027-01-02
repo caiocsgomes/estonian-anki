@@ -5,9 +5,8 @@ import chevron
 
 from common import (
     ROOT,
-    DECK_ID,
-    DECK_NAME,
     anki_note,
+    deck_for,
     fields_for,
     is_verb,
     load_notes,
@@ -17,13 +16,16 @@ from common import (
 
 
 def package(notes, path, note_model=None, verb_note_model=None):
-    deck = genanki.Deck(DECK_ID, DECK_NAME)
+    decks = {}
     noun_model = note_model or model()
     v_model = verb_note_model or verb_model()
     for note in notes:
+        deck_id, deck_name = deck_for(note)
+        if deck_id not in decks:
+            decks[deck_id] = genanki.Deck(deck_id, deck_name)
         selected = v_model if is_verb(note) else noun_model
-        deck.add_note(anki_note(note, selected))
-    result = genanki.Package(deck)
+        decks[deck_id].add_note(anki_note(note, selected))
+    result = genanki.Package(list(decks.values()))
     result.media_files = list(dict.fromkeys(
         str(ROOT / "media" / n["image"]) for n in notes if n.get("image")
     ))

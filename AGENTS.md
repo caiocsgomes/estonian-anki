@@ -3,7 +3,7 @@
 ## Start each task
 
 - Read this file and `README.md`. Do not depend on an earlier chat.
-- The target deck is `Languages::Eesti`.
+- Target decks: `Languages::Eesti` for pictured nouns and adjectives, and `Languages::Eesti::Verbs` for verbs.
 - Run `make setup` if `.venv/` is missing.
 - Run `.venv/bin/python scripts/notes.py list` before adding notes.
 - Check the current Anki profile before synchronizing.
@@ -37,7 +37,8 @@
 - Show the missing verb form and the complete sentence on the back (`<form> — <sentence>`).
 - Show the English meaning and principal parts (`-ma`, `-da`, `ma`-present) in Context on the back.
 - Keep `image` optional for verb notes.
-- Use `estonian::verbs` as the topic tag and `et-verbs-<sequence>` as the stable ID.
+- Store verb cards in the `Languages::Eesti::Verbs` deck without topic tags (`"tags": []`).
+- Use `et-verbs-<sequence>` as the stable ID.
 - Example front: `Ma ___ täna koju. (minema)`
 - Example back: `lähen — Ma lähen täna koju.`
 - Example context: `to go · minema, minna, lähen`
@@ -57,7 +58,7 @@ Verb note JSON schema:
   "prompt": "Ma ___ täna koju. (minema)",
   "answer": "lähen — Ma lähen täna koju.",
   "meaning": "to go",
-  "tags": ["estonian::verbs"],
+  "tags": [],
   "source": "<word_id>-<meaning_id>-<paradigm_id>.json"
 }
 ```

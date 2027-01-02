@@ -9,9 +9,11 @@ import genanki
 
 ROOT = Path(__file__).resolve().parents[1]
 DECK_ID = 1940726011
+VERB_DECK_ID = 1940726014
 MODEL_ID = 1940726012
 VERB_MODEL_ID = 1940726013
 DECK_NAME = "Languages::Eesti"
+VERB_DECK_NAME = "Languages::Eesti::Verbs"
 MODEL_NAME = "Estonian Q-A-Context"
 VERB_MODEL_NAME = "Estonian Verb Sentence"
 FIELDS = ["StableID", "Question", "Answer", "Context", "Picture", "Source"]
@@ -34,14 +36,18 @@ def model_name_for(note):
     return VERB_MODEL_NAME if is_verb(note) else MODEL_NAME
 
 
-def _validate_common(note, path, seen, orders):
+def deck_for(note):
+    return (VERB_DECK_ID, VERB_DECK_NAME) if is_verb(note) else (DECK_ID, DECK_NAME)
+
+
+def _validate_common(note, path, seen, orders, require_tags=True):
     if not isinstance(note["id"], str) or not re.fullmatch(NOTE_ID_PATTERN, note["id"]):
         raise ValueError(f"{path}: invalid stable ID")
     if note["id"] in seen or note["order"] in orders:
         raise ValueError(f"{path}: duplicate ID or order")
     if type(note["order"]) is not int or note["order"] < 1:
         raise ValueError(f"{path}: order must be a positive integer")
-    if not isinstance(note["tags"], list) or not note["tags"]:
+    if not isinstance(note["tags"], list) or (require_tags and not note["tags"]):
         raise ValueError(f"{path}: tags must be a nonempty list")
     if any(not isinstance(t, str) or not re.fullmatch(r"[\w:-]+", t) for t in note["tags"]):
         raise ValueError(f"{path}: invalid tags")
@@ -86,7 +92,7 @@ def load_notes(root=ROOT):
             allowed = required | {"image"}
             if not required.issubset(note) or not set(note).issubset(allowed):
                 raise ValueError(f"{path}: unexpected or missing fields")
-            _validate_common(note, path, seen, orders)
+            _validate_common(note, path, seen, orders, require_tags=False)
             for field in ("prompt", "answer", "meaning"):
                 if not isinstance(note[field], str) or not note[field].strip():
                     raise ValueError(f"{path}: {field} must contain text")
