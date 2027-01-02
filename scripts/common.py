@@ -14,18 +14,21 @@ DECK_NAME = "Languages::Eesti"
 MODEL_NAME = "Estonian Q-A-Context"
 FIELDS = ["StableID", "Question", "Answer", "Context", "Picture", "Source"]
 CASES = ("nominative", "genitive", "partitive")
+TOPIC_PATTERN = r"[a-z]+(?:-[a-z]+)*"
+NOTE_ID_PATTERN = rf"et-{TOPIC_PATTERN}-[0-9]{{3,}}"
 
 
 def load_notes(root=ROOT):
     notes = []
     seen = set()
     orders = set()
+    targets = set()
     for path in sorted((root / "cards").glob("*.json")):
         note = json.loads(path.read_text())
         required = {"id", "order", "forms", "context", "image", "tags", "source"}
         if set(note) != required:
             raise ValueError(f"{path}: unexpected or missing fields")
-        if not re.fullmatch(r"et-kitchen-\d{3}", note["id"]):
+        if not isinstance(note["id"], str) or not re.fullmatch(NOTE_ID_PATTERN, note["id"]):
             raise ValueError(f"{path}: invalid stable ID")
         if note["id"] in seen or note["order"] in orders:
             raise ValueError(f"{path}: duplicate ID or order")
@@ -35,7 +38,7 @@ def load_notes(root=ROOT):
             if not isinstance(note[field], str) or not note[field].strip():
                 raise ValueError(f"{path}: {field} must contain text")
         if not isinstance(note["forms"], dict) or set(note["forms"]) != set(CASES):
-            raise ValueError(f"{path}: nominative, partitive, and genitive are required")
+            raise ValueError(f"{path}: nominative, genitive, and partitive are required")
         for case, value in note["forms"].items():
             if not isinstance(value, str) or not value.strip() or len(value.split()) > 3:
                 raise ValueError(f"{path}: invalid {case} form")
@@ -47,13 +50,20 @@ def load_notes(root=ROOT):
             raise ValueError(f"{path}: image must be a filename")
         if not (root / "media" / note["image"]).is_file():
             raise ValueError(f"{path}: missing image")
-        if not re.fullmatch(r"\d+\.json", note["source"]):
+        if not re.fullmatch(r"[0-9]+(?:-[0-9]+){0,2}\.json", note["source"]):
             raise ValueError(f"{path}: invalid source filename")
         source = json.loads((root / "sources" / note["source"]).read_text())
+        for field in ("word_id", "meaning_id", "paradigm_id"):
+            if type(source.get(field)) is not int or source[field] < 1:
+                raise ValueError(f"{path}: source needs a positive {field}")
         if source["word"] != note["forms"]["nominative"] or not source["meaning_id"]:
             raise ValueError(f"{path}: source does not match answer")
         if source.get("forms") != note["forms"]:
             raise ValueError(f"{path}: forms do not match source evidence")
+        target = (source["word_id"], source["meaning_id"])
+        if target in targets:
+            raise ValueError(f"{path}: duplicate word and meaning; edit the existing note")
+        targets.add(target)
         seen.add(note["id"])
         orders.add(note["order"])
         notes.append(note)
@@ -69,7 +79,7 @@ def fields_for(note):
         "Question": "",
         "Answer": answer,
         "Context": html.escape(note["context"]),
-        "Picture": f'<img src="{html.escape(note["image"], quote=True)}" alt="Kitchen item">',
+        "Picture": f'<img src="{html.escape(note["image"], quote=True)}" alt="Vocabulary picture">',
         "Source": "",
     }
 

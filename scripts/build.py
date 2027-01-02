@@ -11,7 +11,7 @@ def package(notes, path, note_model):
     for note in notes:
         deck.add_note(anki_note(note, note_model))
     result = genanki.Package(deck)
-    result.media_files = [str(ROOT / "media" / n["image"]) for n in notes]
+    result.media_files = list(dict.fromkeys(str(ROOT / "media" / n["image"]) for n in notes))
     result.write_to_file(str(path))
 
 
@@ -23,7 +23,7 @@ def build():
     for path in (out / "sequence").glob("*.apkg"):
         path.unlink()
     note_model = model()
-    package(notes, out / "estonian-kitchen.apkg", note_model)
+    package(notes, out / "estonian.apkg", note_model)
     sections = []
     for note in notes:
         package([note], out / "sequence" / f'{note["order"]:02d}-{note["id"]}.apkg', note_model)
@@ -45,7 +45,7 @@ def build():
     (out / "preview.html").write_text(
         '<!doctype html><html lang="en"><meta charset="utf-8">'
         '<meta name="viewport" content="width=device-width, initial-scale=1">'
-        '<title>Estonian kitchen cards</title><style>'
+        '<title>Estonian vocabulary cards</title><style>'
         + (ROOT / "templates/style.css").read_text()
         + 'body{background:#e8e5de}article{border-radius:16px}'
         + 'summary{cursor:pointer;margin-top:24px}</style>'

@@ -2,6 +2,7 @@
 
 An Estonian vocabulary deck managed as code.
 Add and refine cards across topics with AI agents.
+Start new agent sessions with `AGENTS.md`.
 The target deck is `Languages::Eesti`.
 The front shows only a picture.
 The back shows three singular forms: nominative, genitive, and partitive.
@@ -17,6 +18,7 @@ Run these commands from the repository root:
 
 ```sh
 make setup
+make validate
 make check
 make build
 ```
@@ -30,7 +32,7 @@ Open the first numbered package in `dist/sequence/` with Anki Desktop.
 Preview the card in Anki's browser.
 Import the next numbered package when ready.
 
-To import all cards, open the complete `.apkg` package directly inside `dist/`.
+To import all cards, open `dist/estonian.apkg`.
 Both methods use the same note identities.
 Keep the imported note type and allow existing notes to update.
 Do not select an import option that creates duplicates.
@@ -55,6 +57,10 @@ To restore missing pictures, run `.venv/bin/python scripts/fetch_media.py`.
 Install [AnkiConnect](https://ankiweb.net/shared/info/2055492159) in Anki Desktop.
 Its add-on code is `2055492159`.
 Restart Anki and keep it open.
+
+On a fresh clone, run `make adopt-current` before editing existing notes.
+This saves a local baseline only when Anki matches the repository.
+It does not change Anki.
 
 Preview the changes:
 
@@ -83,6 +89,8 @@ The script records synchronized content in `.state/anki.json`.
 It stops when Anki content differs from both that record and the repository.
 Resolve such conflicts by editing the JSON note before retrying.
 Keep `.state/` on the computer that runs synchronization.
+Set `ANKI_STATE_DIR` to use an existing state directory from another worktree.
+Use that state directory only with the same Anki collection.
 Manual package imports use Anki's own update rules instead of this conflict check.
 
 ## Files
@@ -93,6 +101,7 @@ Manual package imports use Anki's own update rules instead of this conflict chec
 | `cards/` | Editable JSON notes with stable IDs |
 | `templates/` | Front, back, and styling |
 | `sources/` | Dictionary references and meaning evidence |
+| `docs/ekilex.md` | API commands, available data, and limitations |
 | `media/` | Pictures embedded in the packages |
 | `scripts/` | Validation, download, build, and synchronization |
 | `tests/` | Package and update checks |
@@ -109,6 +118,24 @@ Use a new ID for a different learning target.
 The synchronization script updates note content, templates, and styling.
 It preserves the existing template name and position.
 The legacy Question and Source fields stay empty to preserve the note schema.
+
+## Add vocabulary with an agent
+
+Ask the agent to read `AGENTS.md`, then specify the topic and number of cards.
+The guide covers lookup, evidence, identities, validation, previews, and synchronization.
+The agent needs `EKILEX_API_KEY` to verify new vocabulary.
+
+```sh
+.venv/bin/python scripts/notes.py list
+.venv/bin/python scripts/notes.py find "spoon"
+.venv/bin/python scripts/notes.py next food
+.venv/bin/python scripts/ekilex.py search "lusikas"
+```
+
+The current format supports pictured nouns and adjectives with three singular case forms.
+Verbs, sentences, and indeclinable words need a separately agreed card format.
+The agent must ask before introducing that format.
+The build and tests support additional topics and card counts.
 
 ## Sources
 

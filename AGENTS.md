@@ -1,5 +1,28 @@
 # Estonian Anki
 
+## Start each task
+
+- Read this file and `README.md`. Do not depend on an earlier chat.
+- The target deck is `Languages::Eesti`.
+- Run `make setup` if `.venv/` is missing.
+- Run `.venv/bin/python scripts/notes.py list` before adding notes.
+- Check the current Anki profile before synchronizing.
+- Keep one agent responsible for writes and synchronization at a time.
+- On a new clone, run `make adopt-current` before editing existing notes.
+- Adoption records matching notes locally. It does not change Anki.
+- If adoption reports a conflict, reconcile the content before continuing.
+- For another worktree, set `ANKI_STATE_DIR` to the existing checkout's absolute `.state` path.
+- Use the same state directory only for the same Anki collection.
+
+## Supported cards
+
+- The current template supports pictured nouns and adjectives with three singular case forms.
+- Use one clear image that identifies the intended word and meaning.
+- Do not force verbs, sentences, or indeclinable words into this template.
+- Ask for the desired answer forms and prompt before adding another card type.
+- Do not change the existing template to introduce another card type.
+- If a word has no suitable image, ask for one or obtain an attributed image separately.
+
 ## Card rules
 
 - Store editable notes as JSON files in `cards/`.
@@ -17,7 +40,87 @@
 - Keep form evidence and source links in `sources/`, outside the displayed card.
 - Use one verified paradigm consistently when a word has alternative forms.
 - Keep API keys in environment variables. Never save keys in files.
-- Use `estonian::kitchen` tags for kitchen vocabulary.
+- Use `estonian::<topic>` tags, such as `estonian::food`.
+- Existing kitchen notes retain their IDs and tags.
+
+## Create or edit notes
+
+1. Search the inventory with `.venv/bin/python scripts/notes.py find "<word or English meaning>"`.
+2. Read `docs/ekilex.md` for the API commands and response fields.
+3. Check `EKILEX_API_KEY` without printing its value.
+4. If the key is missing, ask the user to provide it through the agent's environment.
+5. Search Ekilex and select an Estonian word ID.
+6. Read the word details and select the intended meaning ID.
+7. Prefer the `eki` dataset when it provides the required evidence.
+8. Retrieve the paradigms and choose one that provides `SgN`, `SgG`, and `SgP`.
+9. Record the plain `value` strings, not pronunciation markup from `displayForm`.
+10. Check whether that word ID and meaning ID already exist in `sources/`.
+11. Edit the existing note if the learning target already exists.
+12. Otherwise, run `.venv/bin/python scripts/notes.py next <topic>`.
+13. Use the suggested ID, order, filename, and tag.
+14. Create a JSON note using the schema below.
+15. Create `sources/<word_id>-<meaning_id>-<paradigm_id>.json`.
+16. Keep source records for different meanings in separate files.
+17. Save the image as `media/<note-id>.<extension>`.
+18. Run `make validate`, `make check`, and `make build`.
+19. Inspect `dist/preview.html`, including the image and the revealed answer.
+20. Run `make preview-sync` before `make sync`.
+21. Report the verified note count and any unresolved issues.
+
+`notes.py next` suggests an identity but does not reserve it.
+Do not run concurrent card-creation tasks in the same repository.
+Never reuse an ID from a deleted note.
+
+### Note schema
+
+All fields are required. Put the note directly inside `cards/`.
+The following is a schema example, not a verified vocabulary entry:
+
+```json
+{
+  "id": "et-topic-001",
+  "order": 21,
+  "forms": {
+    "nominative": "<SgN value>",
+    "genitive": "<SgG value>",
+    "partitive": "<SgP value>"
+  },
+  "context": "<short English meaning>",
+  "image": "et-topic-001.svg",
+  "tags": ["estonian::topic"],
+  "source": "<word_id>-<meaning_id>-<paradigm_id>.json"
+}
+```
+
+Use the next available global order, not the example's `21`.
+IDs follow `et-<lowercase-topic>-<sequence>`. Use at least three digits.
+Hyphenated topics are supported. IDs never change when a word moves between topics.
+
+### Source schema
+
+Use `sources/197146.json` as a working reference.
+Record these fields for every new source:
+
+- `word`, `word_id`, `meaning_id`, and `paradigm_id`.
+- `forms`, matching the note's three forms exactly.
+- `definition`, for the selected meaning.
+- `api_url`, `paradigm_url`, and `image_url`.
+- `checked_on`, with the verification date.
+
+Legacy source filenames containing only a word ID remain valid.
+Add optional proficiency levels and usage evidence only when the API supplies them.
+Keep alternative paradigms separate from the selected forms.
+An English translation may need verification outside the API.
+Do not invent definitions, frequencies, translations, or audio URLs.
+
+### Images
+
+- EKI image URLs come from the selected meaning's `images` list.
+- Run `.venv/bin/python scripts/fetch_media.py` to retrieve missing EKI images.
+- The downloader supports SVG, JPEG, PNG, and WebP.
+- For other image sources, save the file directly and record its URL and attribution.
+- Inspect each image. A word can have images for several different meanings.
+- Do not assume that a publicly accessible image has a redistribution license.
 
 ## Identity and history
 
@@ -25,6 +128,7 @@
 - Keep model ID, deck ID, field order, and template order stable.
 - Keep the legacy Question and Source fields empty. Do not remove these fields.
 - Never delete and recreate existing notes.
+- Keep existing card orders stable when adding new notes.
 - Build exports with `python scripts/build.py`.
 - Use `python scripts/sync.py` to preview Anki changes.
 - Use `python scripts/sync.py --apply` to apply changes.
@@ -32,6 +136,9 @@
 - Stop if Anki content conflicts with the last synchronized content.
 - Preserve review history and tags that Anki users add.
 - Do not remove notes from Anki when a source file disappears.
+- Never delete `.state/anki.json` to bypass a conflict.
+- Existing Anki notes outside this project's note type need an explicit migration task.
+- Do not duplicate those notes automatically.
 
 ## Checks
 

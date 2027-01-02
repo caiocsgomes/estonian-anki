@@ -1,4 +1,5 @@
 import json
+from contextlib import closing
 import shutil
 import sqlite3
 import sys
@@ -27,19 +28,19 @@ class DeckTests(unittest.TestCase):
             package(self.notes, full, model())
             with zipfile.ZipFile(full) as archive:
                 media = json.loads(archive.read("media"))
-                self.assertEqual(len(media), 20)
+                self.assertEqual(len(media), len({n["image"] for n in self.notes}))
                 self.assertEqual(set(media.values()), {n["image"] for n in self.notes})
                 for key, name in media.items():
                     self.assertEqual(archive.read(key), (ROOT / "media" / name).read_bytes())
                 dbpath = root / "all.db"
                 dbpath.write_bytes(archive.read("collection.anki2"))
-            with sqlite3.connect(dbpath) as connection:
+            with closing(sqlite3.connect(dbpath)) as connection:
                 records = connection.execute("select guid, mid, flds from notes").fetchall()
-                self.assertEqual(len(records), 20)
-                self.assertEqual(connection.execute("select count(*) from cards").fetchone()[0], 20)
+                self.assertEqual(len(records), len(self.notes))
+                self.assertEqual(connection.execute("select count(*) from cards").fetchone()[0], len(self.notes))
                 self.assertEqual(
                     [r[0] for r in connection.execute("select due from cards order by due")],
-                    list(range(1, 21)),
+                    sorted(note["order"] for note in self.notes),
                 )
                 self.assertEqual({r[1] for r in records}, {MODEL_ID})
                 by_id = {fields.split("\x1f")[0]: guid for guid, _, fields in records}
@@ -49,7 +50,7 @@ class DeckTests(unittest.TestCase):
                 with zipfile.ZipFile(single) as archive:
                     dbpath = root / f'{note["id"]}.db'
                     dbpath.write_bytes(archive.read("collection.anki2"))
-                with sqlite3.connect(dbpath) as connection:
+                with closing(sqlite3.connect(dbpath)) as connection:
                     rows = connection.execute("select guid, flds from notes").fetchall()
                     self.assertEqual(len(rows), 1)
                     self.assertEqual(rows[0][0], by_id[note["id"]])
@@ -61,7 +62,7 @@ class DeckTests(unittest.TestCase):
         self.assertEqual(anki_note(original, model()).guid, anki_note(changed, model()).guid)
         self.assertNotEqual(
             anki_note(original, model()).guid,
-            anki_note(dict(original, id="et-kitchen-999"), model()).guid,
+            anki_note(dict(original, id="et-example-999"), model()).guid,
         )
 
     def test_sync_rejects_duplicate_notes(self):
@@ -146,7 +147,7 @@ class DeckTests(unittest.TestCase):
                 return [456] if remote else []
             if action == "importPackage":
                 imported.append(params["path"])
-                self.assertEqual(Path(params["path"]).name, "01-et-kitchen-001.apkg")
+                self.assertEqual(Path(params["path"]).name, f'{note["order"]:02d}-{note["id"]}.apkg')
                 remote = {"fields": {k: {"value": v} for k, v in fields_for(note).items()}}
                 return True
             if action == "notesInfo":

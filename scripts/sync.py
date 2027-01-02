@@ -4,6 +4,7 @@ import argparse
 import base64
 import json
 import os
+from pathlib import Path
 from urllib.error import URLError
 from urllib.request import Request, urlopen
 
@@ -11,7 +12,7 @@ from build import build
 from common import ROOT, MODEL_NAME, fields_for, load_notes
 
 ENDPOINT = "http://127.0.0.1:8765"
-STATE = ROOT / ".state" / "anki.json"
+STATE = Path(os.environ.get("ANKI_STATE_DIR", str(ROOT / ".state"))).expanduser() / "anki.json"
 
 
 def api(action, **params):
@@ -78,16 +79,35 @@ def sync_templates(call=None):
         raise RuntimeError("Anki template verification failed")
 
 
+def save_state(state):
+    STATE.parent.mkdir(parents=True, exist_ok=True)
+    temporary = STATE.with_suffix(".tmp")
+    temporary.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n")
+    temporary.replace(STATE)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--apply", action="store_true", help="Apply changes; otherwise only inspect")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--apply", action="store_true", help="Apply changes; otherwise only inspect")
+    mode.add_argument(
+        "--adopt-current", action="store_true",
+        help="Save a local baseline only when Anki content matches the repository; does not change Anki",
+    )
     args = parser.parse_args()
     notes = load_notes()
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
     version = api("version")
     if version < 6:
         raise RuntimeError("AnkiConnect version 6 is required")
-    operations = inspect(notes, state)
+    operations = inspect(notes, {} if args.adopt_current else state)
+    if args.adopt_current:
+        existing = [(note, desired) for note, nid, desired in operations if nid is not None]
+        for note, desired in existing:
+            state[note["id"]] = desired
+        save_state(state)
+        print(f"Recorded {len(existing)} matching notes as the local baseline. Anki was not changed.")
+        return
     for note, nid, desired in operations:
         print(f'{"Existing" if nid else "New"}: {note["id"]} — {note["forms"]["nominative"]}')
     if not args.apply:
@@ -125,10 +145,7 @@ def main():
         if actual != desired:
             raise RuntimeError(f'Anki verification failed: {note["id"]}')
         state[note["id"]] = desired
-        STATE.parent.mkdir(exist_ok=True)
-        temporary = STATE.with_suffix(".tmp")
-        temporary.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n")
-        temporary.replace(STATE)
+        save_state(state)
     sync_templates()
     print(f"Verified {len(operations)} notes and their templates in Anki. Review scheduling was not changed.")
 
