@@ -23,6 +23,16 @@
 - Do not change the existing template to introduce another card type.
 - If a word has no suitable image, ask for one or obtain an attributed image separately.
 
+### Verb card recommendation
+
+- Follow the [*Fluent Forever* approach to verb conjugation](https://blog.fluent-forever.com/how-to-learn-verb-conjugations): learn verb forms in sentences.
+- Use one short Estonian sentence with one blank on the front.
+- Give the `-ma` form as a hint when the card tests conjugation.
+- Show the missing verb form and the complete sentence on the back.
+- Use a picture as an optional clue. A clear action picture can help teach a verb's meaning.
+- Example front: `Ma ___ iga päev kohvi. (jooma)`
+- Example back: `joon — Ma joon iga päev kohvi.`
+
 ## Card rules
 
 - Store editable notes as JSON files in `cards/`.
