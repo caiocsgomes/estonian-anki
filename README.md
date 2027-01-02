@@ -3,7 +3,7 @@
 An Estonian vocabulary deck managed as code.
 Add and refine cards across topics with AI agents.
 Start new agent sessions with `AGENTS.md`.
-The target deck is `Languages::Eesti`.
+The parent deck is `Languages::Eesti`, with subdecks `Languages::Eesti::Nouns` and `Languages::Eesti::Verbs`.
 The front shows only a picture.
 The back shows three singular forms: nominative, genitive, and partitive.
 The forms appear on one comma-separated line.
@@ -134,8 +134,8 @@ On this computer, load it from `~/.config/.credentials.sh` as described in `docs
 .venv/bin/python scripts/ekilex.py search "lusikas"
 ```
 
-The repository supports two card formats:
-- Pictured nouns and adjectives (`Estonian Q-A-Context`) in `Languages::Eesti`, with three singular case forms and `estonian::<topic>` tags.
+The repository supports two card formats under `Languages::Eesti` (which holds no direct cards):
+- Pictured nouns and adjectives (`Estonian Q-A-Context`) in `Languages::Eesti::Nouns`, with three singular case forms and `estonian::<topic>` tags.
 - Verb sentences (`Estonian Verb Sentence`) in `Languages::Eesti::Verbs`, with a fill-in-the-blank sentence, `-ma` hint, principal parts, and no topic tags.
 
 Other card types need a separately agreed format.

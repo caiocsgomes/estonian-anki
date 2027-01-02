@@ -107,6 +107,26 @@ def sync_templates(call=None, model_names=None):
             raise RuntimeError("Anki template verification failed")
 
 
+def check_decks(operations, call=None):
+    """Return existing notes whose Anki cards are not in the repository's target deck."""
+    call = call or api
+    mismatches = {}
+    for note, nid, _ in operations:
+        if nid is None:
+            continue
+        remote = call("notesInfo", notes=[nid])[0]
+        card_ids = remote.get("cards") or []
+        if not card_ids:
+            continue
+        _, target_deck = deck_for(note)
+        cards_info = call("cardsInfo", cards=card_ids)
+        wrong_cards = [c["cardId"] for c in cards_info if c.get("deckName") != target_deck]
+        if wrong_cards:
+            current_decks = sorted({c.get("deckName", "") for c in cards_info if c.get("deckName") != target_deck})
+            mismatches[note["id"]] = (current_decks, wrong_cards, target_deck)
+    return mismatches
+
+
 def save_state(state):
     STATE.parent.mkdir(parents=True, exist_ok=True)
     temporary = STATE.with_suffix(".tmp")
@@ -122,6 +142,10 @@ def main():
         "--adopt-current", action="store_true",
         help="Save a local baseline only when Anki content matches the repository; does not change Anki",
     )
+    parser.add_argument(
+        "--move-decks", action="store_true",
+        help="Allow moving existing Anki cards to the repository's target deck",
+    )
     args = parser.parse_args()
     notes = load_notes()
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
@@ -136,11 +160,21 @@ def main():
         save_state(state)
         print(f"Recorded {len(existing)} matching notes as the local baseline. Anki was not changed.")
         return
+    mismatches = check_decks(operations)
     for note, nid, desired in operations:
         print(f'{"Existing" if nid else "New"}: {note["id"]} — {note_label(note)}')
+        if note["id"] in mismatches:
+            current_decks, _, target_deck = mismatches[note["id"]]
+            print(f'  Deck mismatch: {", ".join(current_decks)} -> {target_deck}')
     if not args.apply:
         print("Preview only. --apply synchronizes note content, templates, and styling.")
         return
+    if mismatches and not args.move_decks:
+        sample = ", ".join(sorted(mismatches)[:5])
+        raise RuntimeError(
+            f"Anki deck conflict for {len(mismatches)} note(s) ({sample}). "
+            "Pass --move-decks to move existing cards, or update scripts/common.py."
+        )
     build()
     for note, nid, desired in operations:
         mname = model_name_for(note)
@@ -171,15 +205,11 @@ def main():
                 raise RuntimeError(f'Unexpected media filename: {stored}')
         if note["tags"]:
             api("addTags", notes=[nid], tags=" ".join(note["tags"]))
-        _, target_deck = deck_for(note)
+        if args.move_decks and note["id"] in mismatches:
+            _, wrong_cards, target_deck = mismatches[note["id"]]
+            api("createDeck", deck=target_deck)
+            api("changeDeck", cards=wrong_cards, deck=target_deck)
         remote = api("notesInfo", notes=[nid])[0]
-        card_ids = remote.get("cards") or []
-        if card_ids:
-            cards_info = api("cardsInfo", cards=card_ids)
-            wrong_deck = [c["cardId"] for c in cards_info if c.get("deckName") != target_deck]
-            if wrong_deck:
-                api("createDeck", deck=target_deck)
-                api("changeDeck", cards=wrong_deck, deck=target_deck)
         actual = {k: v["value"] for k, v in remote["fields"].items()}
         if actual != desired:
             raise RuntimeError(f'Anki verification failed: {note["id"]}')

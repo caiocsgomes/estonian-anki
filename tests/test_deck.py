@@ -12,7 +12,7 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from build import package
-from common import ROOT, DECK_ID, VERB_DECK_ID, MODEL_ID, VERB_MODEL_ID, VERB_MODEL_NAME, anki_note, fields_for, is_verb, load_notes, model, verb_model
+from common import ROOT, DECK_ID, VERB_DECK_ID, MODEL_ID, VERB_MODEL_ID, VERB_MODEL_NAME, anki_note, deck_for, fields_for, is_verb, load_notes, model, verb_model
 import sync
 
 
@@ -266,6 +266,66 @@ class DeckTests(unittest.TestCase):
         self.assertEqual(actions.count("updateModelTemplates"), 1)
         self.assertEqual(actions.count("updateModelStyling"), 1)
         self.assertEqual(set(templates), {"Sentence → Estonian Verb"})
+
+    def test_no_card_targets_parent_deck_directly(self):
+        for note in self.notes:
+            _, deck_name = deck_for(note)
+            self.assertTrue(deck_name.startswith("Languages::Eesti::"), deck_name)
+
+    def test_sync_blocks_silent_deck_moves_without_flag(self):
+        note = self.notes[0]
+        fields = fields_for(note)
+        remote = {"fields": {k: {"value": v} for k, v in fields.items()}, "cards": [999]}
+        deck_name = "Languages::Eesti"
+        actions = []
+
+        def call(action, **params):
+            nonlocal deck_name
+            actions.append(action)
+            if action == "version":
+                return 6
+            if action == "findNotes":
+                return [123]
+            if action == "notesInfo":
+                return [remote]
+            if action == "cardsInfo":
+                return [{"cardId": 999, "deckName": deck_name}]
+            if action == "storeMediaFile":
+                return params["filename"]
+            if action == "addTags":
+                return None
+            if action == "createDeck":
+                return 1
+            if action == "changeDeck":
+                deck_name = params["deck"]
+                return None
+            raise AssertionError(f"Unexpected action: {action}")
+
+        with tempfile.TemporaryDirectory() as directory:
+            state = Path(directory) / "anki.json"
+            state.write_text(json.dumps({note["id"]: fields}))
+            with (
+                patch.object(sync, "STATE", state),
+                patch.object(sync, "api", call),
+                patch.object(sync, "load_notes", return_value=[note]),
+                patch.object(sync, "build"),
+                patch.object(sync, "sync_templates"),
+                patch.object(sys, "argv", ["sync.py", "--apply"]),
+            ):
+                with self.assertRaisesRegex(RuntimeError, "deck conflict"):
+                    sync.main()
+            self.assertNotIn("changeDeck", actions)
+            with (
+                patch.object(sync, "STATE", state),
+                patch.object(sync, "api", call),
+                patch.object(sync, "load_notes", return_value=[note]),
+                patch.object(sync, "build"),
+                patch.object(sync, "sync_templates"),
+                patch.object(sys, "argv", ["sync.py", "--apply", "--move-decks"]),
+            ):
+                sync.main()
+        self.assertEqual(deck_name, deck_for(note)[1])
+        self.assertIn("changeDeck", actions)
 
 
 if __name__ == "__main__":

@@ -3,7 +3,7 @@
 ## Start each task
 
 - Read this file and `README.md`. Do not depend on an earlier chat.
-- Target decks: `Languages::Eesti` for pictured nouns and adjectives, and `Languages::Eesti::Verbs` for verbs.
+- Target decks: `Languages::Eesti::Nouns` for pictured nouns and adjectives, and `Languages::Eesti::Verbs` for verbs. Keep `Languages::Eesti` empty as the parent deck.
 - Run `make setup` if `.venv/` is missing.
 - Run `.venv/bin/python scripts/notes.py list` before adding notes.
 - Check the current Anki profile before synchronizing.
@@ -183,6 +183,7 @@ Do not invent definitions, frequencies, translations, or audio URLs.
 - Use `python scripts/sync.py --apply` to apply changes.
 - Synchronize template and styling changes through AnkiConnect.
 - Stop if Anki content conflicts with the last synchronized content.
+- Stop if an existing Anki card is in a different deck. Use `python scripts/sync.py --apply --move-decks` only after verifying the intended deck.
 - Preserve review history and tags that Anki users add.
 - Do not remove notes from Anki when a source file disappears.
 - Never delete `.state/anki.json` to bypass a conflict.
