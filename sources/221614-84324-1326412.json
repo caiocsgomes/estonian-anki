@@ -1,0 +1,18 @@
+{
+  "word": "purk",
+  "word_id": 221614,
+  "meaning_id": 84324,
+  "paradigm_id": 1326412,
+  "forms": {
+    "nominative": "purk",
+    "genitive": "purgi",
+    "partitive": "purki"
+  },
+  "definition": "laia suuga silindriline anum nt pakendina või säilitusnõuna (ka koos sisuga)",
+  "api_url": "https://ekilex.ee/api/word/details/221614",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/221614",
+  "image_url": "https://sonaveeb.ee/files/images/purk.svg",
+  "image_attribution": "Eesti Keele Instituut (EKI), Piltsõnastik, Köök",
+  "picture_dictionary_url": "https://sonaveeb.ee/wordgame",
+  "checked_on": "2027-01-02"
+}

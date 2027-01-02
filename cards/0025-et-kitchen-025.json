@@ -1,0 +1,15 @@
+{
+  "id": "et-kitchen-025",
+  "order": 25,
+  "forms": {
+    "nominative": "purk",
+    "genitive": "purgi",
+    "partitive": "purki"
+  },
+  "context": "jar",
+  "image": "et-kitchen-025.svg",
+  "tags": [
+    "estonian::kitchen"
+  ],
+  "source": "221614-84324-1326412.json"
+}

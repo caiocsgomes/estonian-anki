@@ -1,0 +1,18 @@
+{
+  "word": "pannilabidas",
+  "word_id": 213583,
+  "meaning_id": 75460,
+  "paradigm_id": 1569758,
+  "forms": {
+    "nominative": "pannilabidas",
+    "genitive": "pannilabida",
+    "partitive": "pannilabidat"
+  },
+  "definition": "pikema käepideme ja laia lameda tööosaga riist pannil küpsetatava toidu ümberpööramiseks ja pannilt äratõstmiseks",
+  "api_url": "https://ekilex.ee/api/word/details/213583",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/213583",
+  "image_url": "https://sonaveeb.ee/files/images/pannilabidas.svg",
+  "image_attribution": "Eesti Keele Instituut (EKI), Piltsõnastik, Köök",
+  "picture_dictionary_url": "https://sonaveeb.ee/wordgame",
+  "checked_on": "2027-01-02"
+}

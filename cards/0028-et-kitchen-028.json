@@ -1,0 +1,15 @@
+{
+  "id": "et-kitchen-028",
+  "order": 28,
+  "forms": {
+    "nominative": "nõudepesuvahend",
+    "genitive": "nõudepesuvahendi",
+    "partitive": "nõudepesuvahendit"
+  },
+  "context": "dishwashing liquid",
+  "image": "et-kitchen-028.svg",
+  "tags": [
+    "estonian::kitchen"
+  ],
+  "source": "1336865-629628-1611551.json"
+}

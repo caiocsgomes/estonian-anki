@@ -1,0 +1,15 @@
+{
+  "id": "et-kitchen-024",
+  "order": 24,
+  "forms": {
+    "nominative": "suhkrutoos",
+    "genitive": "suhkrutoosi",
+    "partitive": "suhkrutoosi"
+  },
+  "context": "sugar bowl",
+  "image": "et-kitchen-024.svg",
+  "tags": [
+    "estonian::kitchen"
+  ],
+  "source": "236821-100193-1555184.json"
+}

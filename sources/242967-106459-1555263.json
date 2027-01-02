@@ -1,0 +1,19 @@
+{
+  "word": "teekann",
+  "word_id": 242967,
+  "meaning_id": 106459,
+  "paradigm_id": 1555263,
+  "forms": {
+    "nominative": "teekann",
+    "genitive": "teekannu",
+    "partitive": "teekannu"
+  },
+  "definition": "kann, kuhu tee(ekstrakt) valmistatakse",
+  "api_url": "https://ekilex.ee/api/word/details/242967",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/242967",
+  "image_url": "https://sonaveeb.ee/files/images/tee.svg",
+  "image_attribution": "Eesti Keele Instituut (EKI), Piltsõnastik, Köök",
+  "picture_dictionary_url": "https://sonaveeb.ee/wordgame",
+  "checked_on": "2027-01-02",
+  "picture_dictionary_label": "kann"
+}

@@ -1,0 +1,18 @@
+{
+  "word": "vaagen",
+  "word_id": 252054,
+  "meaning_id": 56327,
+  "paradigm_id": 1555187,
+  "forms": {
+    "nominative": "vaagen",
+    "genitive": "vaagna",
+    "partitive": "vaagnat"
+  },
+  "definition": "ümmargune või ovaalne madal lauanõu toitude lauale asetamiseks",
+  "api_url": "https://ekilex.ee/api/word/details/252054",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/252054",
+  "image_url": "https://sonaveeb.ee/files/images/k77k_vaagen.svg",
+  "image_attribution": "Eesti Keele Instituut (EKI), Piltsõnastik, Köök",
+  "picture_dictionary_url": "https://sonaveeb.ee/wordgame",
+  "checked_on": "2027-01-02"
+}

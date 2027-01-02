@@ -1,0 +1,18 @@
+{
+  "word": "pliit",
+  "word_id": 218095,
+  "meaning_id": 571175,
+  "paradigm_id": 1350311,
+  "forms": {
+    "nominative": "pliit",
+    "genitive": "pliidi",
+    "partitive": "pliiti"
+  },
+  "definition": "kuumutatava plaadiga (või plaatidega) seade toidu valmistamiseks või millegi soojendamiseks",
+  "api_url": "https://ekilex.ee/api/word/details/218095",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/218095",
+  "image_url": "https://sonaveeb.ee/files/images/k77k_pliit.svg",
+  "image_attribution": "Eesti Keele Instituut (EKI), Piltsõnastik, Köök",
+  "picture_dictionary_url": "https://sonaveeb.ee/wordgame",
+  "checked_on": "2027-01-02"
+}

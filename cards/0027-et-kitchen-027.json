@@ -1,0 +1,15 @@
+{
+  "id": "et-kitchen-027",
+  "order": 27,
+  "forms": {
+    "nominative": "pannilabidas",
+    "genitive": "pannilabida",
+    "partitive": "pannilabidat"
+  },
+  "context": "cooking spatula",
+  "image": "et-kitchen-027.svg",
+  "tags": [
+    "estonian::kitchen"
+  ],
+  "source": "213583-75460-1569758.json"
+}

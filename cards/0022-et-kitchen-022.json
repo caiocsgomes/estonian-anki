@@ -1,0 +1,15 @@
+{
+  "id": "et-kitchen-022",
+  "order": 22,
+  "forms": {
+    "nominative": "kubu",
+    "genitive": "kubu",
+    "partitive": "kubu"
+  },
+  "context": "range hood",
+  "image": "et-kitchen-022.svg",
+  "tags": [
+    "estonian::kitchen"
+  ],
+  "source": "1282988-628660-1555183.json"
+}

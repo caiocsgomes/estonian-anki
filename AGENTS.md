@@ -14,6 +14,14 @@
 - For another worktree, set `ANKI_STATE_DIR` to the existing checkout's absolute `.state` path.
 - Use the same state directory only for the same Anki collection.
 
+## Git approval
+
+- Show the diff before committing or pushing repository changes.
+- Ask for approval to commit and push after showing the diff.
+- Commit approved changes to `main`.
+- Push approved commits to `origin/main`.
+- Do not create a task branch or open a pull request.
+
 ## Supported cards
 
 - The current template supports pictured nouns and adjectives with three singular case forms.

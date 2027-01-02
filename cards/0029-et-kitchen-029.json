@@ -1,0 +1,15 @@
+{
+  "id": "et-kitchen-029",
+  "order": 29,
+  "forms": {
+    "nominative": "svamm",
+    "genitive": "svammi",
+    "partitive": "svammi"
+  },
+  "context": "cleaning sponge",
+  "image": "et-kitchen-029.svg",
+  "tags": [
+    "estonian::kitchen"
+  ],
+  "source": "238408-50250-1555140.json"
+}

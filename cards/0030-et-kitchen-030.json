@@ -1,0 +1,15 @@
+{
+  "id": "et-kitchen-030",
+  "order": 30,
+  "forms": {
+    "nominative": "lapp",
+    "genitive": "lapi",
+    "partitive": "lappi"
+  },
+  "context": "cleaning cloth",
+  "image": "et-kitchen-030.svg",
+  "tags": [
+    "estonian::kitchen"
+  ],
+  "source": "192715-52901-1555189.json"
+}

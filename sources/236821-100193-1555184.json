@@ -1,0 +1,18 @@
+{
+  "word": "suhkrutoos",
+  "word_id": 236821,
+  "meaning_id": 100193,
+  "paradigm_id": 1555184,
+  "forms": {
+    "nominative": "suhkrutoos",
+    "genitive": "suhkrutoosi",
+    "partitive": "suhkrutoosi"
+  },
+  "definition": "nõu suhkru hoidmiseks ja serveerimiseks",
+  "api_url": "https://ekilex.ee/api/word/details/236821",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/236821",
+  "image_url": "https://sonaveeb.ee/files/images/k77k_suhkrutoos.svg",
+  "image_attribution": "Eesti Keele Instituut (EKI), Piltsõnastik, Köök",
+  "picture_dictionary_url": "https://sonaveeb.ee/wordgame",
+  "checked_on": "2027-01-02"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "et-kitchen-021",
+  "order": 21,
+  "forms": {
+    "nominative": "pliit",
+    "genitive": "pliidi",
+    "partitive": "pliiti"
+  },
+  "context": "stove",
+  "image": "et-kitchen-021.svg",
+  "tags": [
+    "estonian::kitchen"
+  ],
+  "source": "218095-571175-1350311.json"
+}

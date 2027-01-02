@@ -1,0 +1,15 @@
+{
+  "id": "et-kitchen-031",
+  "order": 31,
+  "forms": {
+    "nominative": "rätik",
+    "genitive": "rätiku",
+    "partitive": "rätikut"
+  },
+  "context": "dish towel",
+  "image": "et-kitchen-031.svg",
+  "tags": [
+    "estonian::kitchen"
+  ],
+  "source": "229618-92762-1323004.json"
+}

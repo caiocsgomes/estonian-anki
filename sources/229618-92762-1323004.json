@@ -1,0 +1,18 @@
+{
+  "word": "rätik",
+  "word_id": 229618,
+  "meaning_id": 92762,
+  "paradigm_id": 1323004,
+  "forms": {
+    "nominative": "rätik",
+    "genitive": "rätiku",
+    "partitive": "rätikut"
+  },
+  "definition": "muuks otstarbeks kasutatav nelinurkne või piklik riideese või riidetükk (nt nuuskamiseks, nõude kuivatamiseks)",
+  "api_url": "https://ekilex.ee/api/word/details/229618",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/229618",
+  "image_url": "https://sonaveeb.ee/files/images/koogiratik2.svg",
+  "image_attribution": "Eesti Keele Instituut (EKI), Piltsõnastik, Köök",
+  "picture_dictionary_url": "https://sonaveeb.ee/wordgame",
+  "checked_on": "2027-01-02"
+}

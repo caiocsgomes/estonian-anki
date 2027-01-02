@@ -1,0 +1,15 @@
+{
+  "id": "et-kitchen-023",
+  "order": 23,
+  "forms": {
+    "nominative": "teekann",
+    "genitive": "teekannu",
+    "partitive": "teekannu"
+  },
+  "context": "teapot",
+  "image": "et-kitchen-023.svg",
+  "tags": [
+    "estonian::kitchen"
+  ],
+  "source": "242967-106459-1555263.json"
+}

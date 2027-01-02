@@ -1,0 +1,15 @@
+{
+  "id": "et-kitchen-026",
+  "order": 26,
+  "forms": {
+    "nominative": "vaagen",
+    "genitive": "vaagna",
+    "partitive": "vaagnat"
+  },
+  "context": "serving platter",
+  "image": "et-kitchen-026.svg",
+  "tags": [
+    "estonian::kitchen"
+  ],
+  "source": "252054-56327-1555187.json"
+}

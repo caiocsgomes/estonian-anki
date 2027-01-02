@@ -1,0 +1,18 @@
+{
+  "word": "nõudepesuvahend",
+  "word_id": 1336865,
+  "meaning_id": 629628,
+  "paradigm_id": 1611551,
+  "forms": {
+    "nominative": "nõudepesuvahend",
+    "genitive": "nõudepesuvahendi",
+    "partitive": "nõudepesuvahendit"
+  },
+  "definition": "spetsiaalne aine nõude pesemiseks",
+  "api_url": "https://ekilex.ee/api/word/details/1336865",
+  "paradigm_url": "https://ekilex.ee/api/paradigm/details/1336865",
+  "image_url": "https://sonaveeb.ee/files/images/k77k_n6udepesuvahend.svg",
+  "image_attribution": "Eesti Keele Instituut (EKI), Piltsõnastik, Köök",
+  "picture_dictionary_url": "https://sonaveeb.ee/wordgame",
+  "checked_on": "2027-01-02"
+}
